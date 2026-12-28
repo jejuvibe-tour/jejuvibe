@@ -34,7 +34,7 @@ jejuvibetour-site/
   모두 같은 Signature 배지·카드 버튼(`View Details` + `WhatsApp` +82 10 3485 8818)·모달 CTA(`WhatsApp inquiry` + `Email inquiry`)로 통일되어 있고, ToursByLocals 예약 링크·표기는 모두 제거되었습니다.
   가격은 **8시간 = USD 350 / group** 기준으로 전부 `/ group` 통일:
   - 기존 Signature 5개 — `From USD 350 / group`
-  - `Mt. Halla Private Hiking` (9 hrs) — `From USD 400 / group` (8시간 $350 + 1시간 연장). 2026-12-28 식사(흑돼지 BBQ·생선·막걸리 저녁)를 포함 목록에서 빼고 식사 미포함으로 수정, 코스는 백록담(성판악/관음사)·영실·어리목 중 체력·날씨에 맞춰 유연 선택(정상 필수 아님).
+  - `Mt. Halla Private Hiking` (9 hrs) — `From USD 420 / group` (8시간 $350 + 1시간 연장, 2026-12-28 US$400→US$420 조정). 2026-12-28 식사(흑돼지 BBQ·생선·막걸리 저녁)를 포함 목록에서 빼고 식사 미포함으로 수정, 코스는 백록담(성판악/관음사)·영실·어리목 중 체력·날씨에 맞춰 유연 선택(정상 필수 아님).
   - `A Bite of Jeju` (3 hrs, walking) — `From USD 150 / group`
   - `2-Day Jeju Vibe` (2 days) — `From USD 700 / group`
   - `3-Day Jeju Vibe` (3 days) — `From USD 1,000 / group`
