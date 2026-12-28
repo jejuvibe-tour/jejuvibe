@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JejuVibeTour — Private Jeju Island Tours with Local Guides</title>
+<meta name="description" content="Visit Jeju. Vibe Jeju. Eight private, small-group full-day tours led by certified local guides — haenyeo culture, Jeju onggi pottery, farm-to-table cooking, and signature tours of Jeju’s coast, forest, and history. Book direct on WhatsApp.">
+<meta name="theme-color" content="#0f1c27">
+<meta property="og:type" content="website">
+<meta property="og:title" content="JejuVibeTour — Private Jeju Island Tours with Local Guides">
+<meta property="og:description" content="Beyond sightseeing—uniquely crafted experiences, only with us. Three Exclusive Experiences and five Private Signature Tours led by certified local guides.">
+<meta property="og:image" content="assets/hero.webp">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap" rel="stylesheet">
+<style>
+/* ============ Tokens ============ */
+:root{
+  --ink:#14212b;
+  --ink-soft:#3c4d59;
+  --muted:#66757f;
+  --basalt-950:#08121a;
+  --basalt-900:#0f1c27;
+  --basalt-800:#152737;
+  --basalt-700:#22394c;
+  --terra:#d05d28;
+  --terra-dark:#ad4819;
+  --terra-soft:#f6dcc9;
+  --terra-tint:#fbf0e7;
+  --sand:#f7f2e9;
+  --cream:#fffdf9;
+  --white:#ffffff;
+  --line:#e6dccd;
+  --line-dark:rgba(255,255,255,.14);
+  --wa:#1f8a53;
+  --wa-dark:#167042;
+  --radius:22px;
+  --radius-sm:14px;
+  --shadow-sm:0 1px 2px rgba(16,26,35,.05), 0 8px 24px rgba(16,26,35,.06);
+  --shadow-md:0 18px 48px rgba(12,22,31,.14);
+  --font-display:"Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body:"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --container:1180px;
+  --header-h:78px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font-body);font-size:16px;line-height:1.65;color:var(--ink);background:var(--sand);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.15;letter-spacing:-.01em;margin:0}
+p{margin:0 0 1em}
+ul{margin:0}
+::selection{background:var(--terra);color:#fff}
+:focus-visible{outline:3px solid var(--terra);outline-offset:2px;border-radius:6px}
+.skip-link{position:absolute;left:-9999px;top:12px;z-index:200;background:var(--basalt-900);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+.skip-link:focus{left:16px}
+.container{max-width:var(--container);margin:0 auto;padding:0 24px}
+
+/* ============ Buttons ============ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:999px;border:1px solid transparent;font-family:var(--font-body);font-size:15px;font-weight:600;line-height:1.2;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .16s ease, background-color .2s ease, border-color .2s ease, color .2s ease, box-shadow .2s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;flex:0 0 auto}
+.btn-primary{background:var(--terra);color:#fff}
+.btn-primary:hover{background:var(--terra-dark)}
+.btn-dark{background:var(--basalt-900);color:#fff}
+.btn-dark:hover{background:var(--basalt-800)}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-dark)}
+.btn-outline{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.55);color:#fff}
+.btn-outline:hover{background:rgba(255,255,255,.14);border-color:#fff}
+.btn-outline-dark{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-outline-dark:hover{border-color:var(--basalt-800);background:rgba(20,33,43,.05)}
+.btn-sm{padding:11px 18px;font-size:14px}
+.btn-block{width:100%}
+
+/* ============ Header ============ */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,253,249,.95);backdrop-filter:saturate(1.3) blur(12px);-webkit-backdrop-filter:saturate(1.3) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s ease, box-shadow .2s ease}
+.site-header.is-scrolled{border-bottom-color:var(--line);box-shadow:0 8px 26px rgba(14,25,35,.06)}
+.header-inner{max-width:var(--container);margin:0 auto;padding:0 24px;height:var(--header-h);display:flex;align-items:center;gap:18px}
+.brand{display:inline-flex;align-items:center;flex:0 0 auto;text-decoration:none}
+.brand img{height:46px;width:auto}
+.primary-nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.nav-link{padding:10px 14px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:500;color:var(--ink-soft);transition:background-color .18s ease, color .18s ease}
+.nav-link:hover{color:var(--ink);background:rgba(208,93,40,.09)}
+.nav-cta{margin-left:10px}
+.nav-toggle{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer;align-items:center;justify-content:center}
+.nav-toggle svg{width:22px;height:22px}
+.nav-toggle .icon-close{display:none}
+.nav-toggle[aria-expanded="true"] .icon-open{display:none}
+.nav-toggle[aria-expanded="true"] .icon-close{display:block}
+
+/* ============ Hero ============ */
+.hero{position:relative;display:flex;align-items:center;min-height:min(90vh,820px);color:#fff;background:var(--basalt-900) url("assets/hero.webp") center/cover no-repeat;isolation:isolate;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg, rgba(7,15,22,.92) 0%, rgba(7,15,22,.76) 36%, rgba(7,15,22,.34) 68%, rgba(7,15,22,.12) 100%), linear-gradient(0deg, rgba(7,15,22,.6) 0%, rgba(7,15,22,0) 48%)}
+.hero-inner{width:100%;max-width:var(--container);margin:0 auto;padding:92px 24px 132px}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:12px;margin:0;font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#f4c4a1}
+.hero-eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.hero h1{margin:20px 0 18px;font-size:clamp(2.75rem,6.6vw,5.2rem);font-weight:600;letter-spacing:-.025em;line-height:1.02}
+.hero h1 em{display:inline-block;font-style:italic;font-weight:500;color:#f7c7a4}
+.hero-lead{margin:0 0 14px;font-family:var(--font-display);font-size:clamp(1.28rem,2.1vw,1.68rem);font-style:italic;font-weight:500;line-height:1.32;max-width:34ch}
+.hero-sub{margin:0 0 32px;max-width:52ch;font-size:1.03rem;line-height:1.68;color:rgba(255,255,255,.84)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px 24px;margin:38px 0 0;padding:0;list-style:none;font-size:13.5px;font-weight:500;color:rgba(255,255,255,.82)}
+.hero-tags li{display:inline-flex;align-items:center;gap:8px}
+.hero-tags svg{width:15px;height:15px;color:#f4c4a1}
+
+/* ============ Fact bar ============ */
+.factbar-wrap{position:relative;z-index:2;max-width:var(--container);margin:-64px auto 0;padding:0 24px}
+.factbar{list-style:none;margin:0;padding:10px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-md)}
+.factbar li{display:flex;gap:14px;align-items:flex-start;padding:16px 16px}
+.factbar .ico{display:grid;place-items:center;flex:0 0 auto;width:42px;height:42px;border-radius:12px;background:var(--terra-tint);color:var(--terra)}
+.factbar .ico svg{width:21px;height:21px}
+.factbar strong{display:block;font-size:14.5px;font-weight:600;line-height:1.3;margin-bottom:2px}
+.factbar span{display:block;font-size:13px;line-height:1.48;color:var(--muted)}
+
+/* ============ Sections ============ */
+.section{padding:98px 0}
+.section-alt{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:760px;margin-bottom:48px}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;margin:0 0 4px;font-family:var(--font-body);font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--terra)}
+.eyebrow::before{content:"";width:30px;height:1px;background:currentColor}
+.section-head h2{margin:10px 0 16px;font-size:clamp(2rem,3.8vw,2.95rem)}
+.section-lead{font-size:1.06rem;line-height:1.68;color:var(--ink-soft);max-width:62ch;margin:0}
+
+/* ============ Tours ============ */
+.tours-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:stretch}
+.tour-card{display:flex;flex-direction:column;background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .25s ease, box-shadow .25s ease}
+.tour-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.tour-media{position:relative;aspect-ratio:4/3;overflow:hidden;background:#dcd4c6}
+.tour-media img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.tour-card:hover .tour-media img{transform:scale(1.05)}
+.tour-badge{position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;background:rgba(8,18,26,.82);backdrop-filter:blur(4px);color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.tour-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:#f4a26b}
+.tour-body{display:flex;flex-direction:column;flex:1;padding:26px 26px 28px}
+.tour-title{margin:0 0 10px;font-size:1.4rem;line-height:1.24}
+.tour-desc{margin:0 0 18px;font-size:14.8px;line-height:1.64;color:var(--ink-soft)}
+.tour-meta{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 18px}
+.tour-meta li{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:var(--sand);border:1px solid var(--line);font-size:12.5px;font-weight:500;color:var(--ink-soft);white-space:nowrap}
+.tour-meta svg{width:14px;height:14px;color:var(--terra)}
+.tour-price{display:flex;flex-direction:column;gap:3px;margin:0 0 20px;padding-top:18px;border-top:1px dashed var(--line)}
+.tour-price .price-line{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px}
+.tour-price .amount{font-family:var(--font-display);font-size:1.55rem;font-weight:600;line-height:1.1}
+.tour-price .unit{font-size:13.5px;font-weight:500;color:var(--muted)}
+.tour-price small{font-size:12.8px;line-height:1.48;color:var(--muted)}
+.tour-actions{display:flex;gap:10px;margin-top:auto}
+.tour-actions .btn{flex:1 1 auto;padding-left:16px;padding-right:16px}
+.tour-actions .btn-wa{flex:0 0 auto;padding-left:15px;padding-right:15px}
+.tour-badge--signature::before{background:#8cc8ea}
+
+/* ============ Tour filter & groups ============ */
+.tour-filter{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 42px}
+.filter-btn{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:var(--cream);color:var(--ink-soft);font-family:var(--font-body);font-size:14.5px;font-weight:600;line-height:1.2;cursor:pointer;transition:background-color .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease}
+.filter-btn:hover{border-color:var(--basalt-800);color:var(--ink)}
+.filter-btn .count{display:inline-grid;place-items:center;min-width:24px;height:22px;padding:0 7px;border-radius:999px;background:var(--sand);border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--ink-soft)}
+.filter-btn.is-active{background:var(--basalt-900);border-color:var(--basalt-900);color:#fff;box-shadow:0 8px 20px rgba(12,22,31,.18)}
+.filter-btn.is-active .count{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.24);color:#fff}
+.tour-group{scroll-margin-top:96px}
+.tour-group[hidden]{display:none}
+.tour-group + .tour-group{margin-top:78px;padding-top:64px;border-top:1px dashed var(--line)}
+.tour-groups.is-filtered .tour-group + .tour-group{margin-top:0;padding-top:0;border-top:0}
+.tour-group-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 28px;margin:0 0 26px}
+.tour-group-head h3{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:clamp(1.5rem,2.4vw,1.95rem)}
+.tour-group-count{display:inline-flex;align-items:center;padding:5px 12px;border-radius:999px;background:var(--terra-tint);border:1px solid var(--terra-soft);font-family:var(--font-body);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra-dark)}
+.tour-group-head p{margin:0;max-width:58ch;font-size:14.6px;line-height:1.6;color:var(--muted)}
+.tours-grid--five{grid-template-columns:repeat(6,1fr)}
+.tours-grid--five .tour-card{grid-column:span 2}
+.tours-grid--five .tour-card:nth-child(4),.tours-grid--five .tour-card:nth-child(5){grid-column:span 3}
+.tours-grid--five .tour-card:nth-child(4) .tour-media,.tours-grid--five .tour-card:nth-child(5) .tour-media{aspect-ratio:16/10}
+
+/* ============ Guides ============ */
+.guides-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:stretch}
+.guide-card{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.guide-photo{aspect-ratio:4/5;overflow:hidden;background:#dcd4c6}
+.guide-photo img{width:100%;height:100%;object-fit:cover;object-position:center}
+.guide-body{display:flex;flex-direction:column;flex:1;padding:26px 26px 28px}
+.guide-name{font-size:1.5rem;line-height:1.2}
+.guide-role{margin:7px 0 16px;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.guide-bio{font-size:14.4px;line-height:1.68;color:var(--ink-soft)}
+.guide-bio p+p{margin-top:.8em}
+.guide-bio em{font-style:italic;color:var(--ink)}
+.guide-bio a{color:var(--terra-dark);font-weight:500;text-underline-offset:3px}
+.guide-bio a:hover{color:var(--terra)}
+.guide-tags{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;padding:0;list-style:none}
+.guide-tags li{padding:5px 10px;border-radius:999px;background:var(--sand);border:1px solid var(--line);font-size:12px;font-weight:500;color:var(--ink-soft)}
+.book-card{display:flex;align-items:center;gap:14px;margin-top:18px;padding:12px 14px 12px 12px;border:1px solid var(--line);border-radius:16px;background:var(--sand);text-decoration:none;transition:border-color .2s ease, box-shadow .2s ease, transform .16s ease}
+.book-card:hover{border-color:var(--terra);box-shadow:0 8px 20px rgba(16,26,35,.08);transform:translateY(-1px)}
+.book-cover{flex:0 0 auto;width:64px;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:6px;box-shadow:0 6px 14px rgba(12,22,31,.28)}
+.book-info{display:flex;flex-direction:column;min-width:0}
+.book-kicker{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.book-title{font-family:var(--font-display);font-size:1.1rem;font-weight:600;line-height:1.2;color:var(--ink)}
+.book-sub{font-size:12.5px;line-height:1.4;color:var(--muted)}
+.book-cta{display:inline-flex;align-items:center;gap:4px;margin-top:4px;font-size:12px;font-weight:600;color:var(--terra-dark)}
+.book-cta svg{width:12px;height:12px}
+.book-card:hover .book-cta{text-decoration:underline;text-underline-offset:2px}
+
+/* ============ Why / Contact ============ */
+.why{position:relative;background:radial-gradient(900px 520px at 88% 6%, rgba(208,93,40,.24), transparent 62%), var(--basalt-900);color:#fff}
+.why .eyebrow{color:#f4b28d}
+.why h2{color:#fff}
+.why .section-lead{color:rgba(255,255,255,.78)}
+.why-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:start}
+.why-grid>*{min-width:0}
+.feature-list{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:24px}
+.feature-list li{display:flex;gap:16px;align-items:flex-start}
+.feature-num{display:grid;place-items:center;flex:0 0 auto;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.28);font-family:var(--font-display);font-size:1rem;font-weight:600;color:#f6c6a4}
+.feature-list strong{display:block;margin-bottom:2px;font-size:1.05rem;font-weight:600}
+.feature-list p{margin:0;font-size:14.5px;line-height:1.62;color:rgba(255,255,255,.74)}
+.contact-card{background:var(--cream);color:var(--ink);border-radius:var(--radius);padding:34px 32px 30px;box-shadow:var(--shadow-md)}
+.contact-card .eyebrow{margin-bottom:8px}
+.contact-card h3{margin:0 0 10px;font-size:1.9rem;color:var(--ink)}
+.contact-card p{font-size:14.8px;line-height:1.64;color:var(--ink-soft)}
+.contact-actions{display:grid;gap:10px;margin:22px 0 16px}
+.contact-card .btn{white-space:normal;line-height:1.3;text-align:center}
+.contact-card .contact-note{margin:0;font-size:12.5px;color:var(--muted)}
+.contact-card .contact-ig{margin-top:6px}
+.contact-ig a{color:var(--terra-dark);font-weight:600;text-decoration:none}
+.contact-ig a:hover{text-decoration:underline;text-underline-offset:2px}
+
+/* ============ FAQ ============ */
+.faq-list{max-width:880px;display:grid;gap:12px}
+.faq-item{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:0 22px}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:19px 0;font-size:15.8px;font-weight:600;line-height:1.45}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item .plus{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--terra-tint);color:var(--terra);display:grid;place-items:center;transition:transform .22s ease, background-color .2s ease}
+.faq-item .plus svg{width:15px;height:15px}
+.faq-item[open] .plus{transform:rotate(45deg);background:var(--terra);color:#fff}
+.faq-a{padding:0 0 20px;font-size:14.8px;line-height:1.68;color:var(--ink-soft);max-width:74ch}
+.faq-a p{margin:0 0 .5em}
+.faq-a p:last-child{margin-bottom:0}
+
+/* ============ Footer ============ */
+.site-footer{background:var(--basalt-950);color:rgba(255,255,255,.7);padding:66px 0 28px;font-size:14.2px}
+.footer-grid{display:grid;grid-template-columns:1.35fr .8fr 1.25fr;gap:44px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer-name{margin:0;font-family:var(--font-display);font-size:1.65rem;color:#fff;letter-spacing:.01em}
+.footer-tag{margin:4px 0 14px;font-family:var(--font-display);font-size:1.05rem;font-style:italic;color:#e9b792}
+.footer-about{margin:0;max-width:38ch;line-height:1.65;color:rgba(255,255,255,.62)}
+.site-footer h4{margin:0 0 14px;font-family:var(--font-body);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.site-footer a{color:rgba(255,255,255,.72);text-decoration:none}
+.site-footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.footer-contact li{display:flex;gap:10px;align-items:flex-start}
+.footer-contact svg{width:17px;height:17px;flex:0 0 auto;margin-top:3px;color:#e9b792}
+.footer-address{margin:14px 0 0;font-style:normal;line-height:1.6;color:rgba(255,255,255,.55);font-size:13.2px}
+.footer-bottom{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:22px;font-size:12.8px;color:rgba(255,255,255,.48)}
+
+/* ============ Floating WhatsApp ============ */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:55;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--wa);color:#fff;box-shadow:0 12px 28px rgba(12,70,38,.42);transition:transform .2s ease, background-color .2s ease}
+.wa-float:hover{transform:scale(1.07);background:var(--wa-dark)}
+.wa-float svg{width:29px;height:29px}
+
+/* ============ Modal ============ */
+.no-scroll{overflow:hidden}
+.modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:24px}
+.modal[hidden]{display:none}
+.modal-backdrop{position:absolute;inset:0;background:rgba(5,12,18,.76);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.modal-shell{position:relative;z-index:1;width:min(980px,100%);max-height:92vh;display:flex}
+.modal-panel{width:100%;overflow-y:auto;overscroll-behavior:contain;background:var(--cream);border-radius:24px;box-shadow:0 30px 90px rgba(0,0,0,.5)}
+.modal-close{position:absolute;top:14px;right:14px;z-index:5;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:none;background:rgba(8,18,26,.78);color:#fff;cursor:pointer;transition:background-color .2s ease, transform .2s ease}
+.modal-close:hover{background:var(--terra);transform:rotate(90deg)}
+.modal-close svg{width:20px;height:20px}
+.modal-hero{width:100%;aspect-ratio:16/8.4;object-fit:cover;background:#dcd4c6}
+.modal-thumbs{display:flex;gap:8px;padding:12px 22px 0;overflow-x:auto;scrollbar-width:thin}
+.thumb{flex:0 0 auto;width:82px;height:58px;padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;background:#dcd4c6;cursor:pointer;opacity:.7;transition:opacity .18s ease, border-color .18s ease}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb:hover,.thumb.is-active{opacity:1;border-color:var(--terra)}
+.modal-body{padding:26px 34px 36px}
+.modal-body h3{margin:2px 0 12px;font-size:clamp(1.7rem,3vw,2.25rem);line-height:1.15}
+.modal-lead{margin:0 0 20px;font-size:1.03rem;line-height:1.68;color:var(--ink-soft);max-width:70ch}
+.modal-facts{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0;margin:0 0 20px}
+.modal-facts li{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:11px 14px}
+.modal-facts span{display:block;font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.modal-facts strong{font-size:14px;font-weight:600}
+.modal-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:4px}
+.modal-price .amount{font-family:var(--font-display);font-size:2rem;font-weight:600;line-height:1.1}
+.modal-price .unit{font-size:14px;font-weight:500;color:var(--muted)}
+.modal-price-note{margin:0 0 4px;font-size:13.5px;color:var(--muted)}
+.modal-body h4{margin:30px 0 10px;font-size:1.3rem}
+.modal-body h4:first-of-type{margin-top:26px}
+.modal-body p{font-size:15px;line-height:1.7;color:var(--ink-soft)}
+.modal-body p+p{margin-top:.7em}
+.timeline{list-style:none;margin:0 0 0 6px;padding:0 0 0 22px;border-left:2px solid var(--terra-soft);display:grid}
+.timeline li{position:relative;padding:0 0 20px}
+.timeline li:last-child{padding-bottom:2px}
+.timeline li::before{content:"";position:absolute;left:-29px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--terra);border:2px solid var(--cream);box-shadow:0 0 0 1px var(--terra-soft)}
+.timeline .t{display:block;font-size:12.5px;font-weight:700;letter-spacing:.03em;color:var(--terra-dark)}
+.timeline .h{display:block;margin:1px 0 3px;font-size:15px;font-weight:600;color:var(--ink)}
+.timeline p{margin:0;font-size:14.4px;line-height:1.64}
+.timeline .sub{display:block;margin-top:8px;padding-left:14px;border-left:2px solid var(--line);font-size:14px;color:var(--ink-soft)}
+.timeline .sub b{color:var(--ink);font-weight:600}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.tick-list,.cross-list{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:14.4px;line-height:1.55;color:var(--ink-soft)}
+.tick-list li,.cross-list li{display:flex;gap:9px;align-items:flex-start}
+.tick-list svg,.cross-list svg{flex:0 0 auto;width:17px;height:17px;margin-top:3px}
+.tick-list svg{color:var(--wa)}
+.cross-list svg{color:#b3533f}
+.note-box{margin-top:28px;padding:18px 20px;border-radius:16px;background:var(--sand);border:1px solid var(--line)}
+.note-box h4{margin:0 0 8px;font-size:1.15rem}
+.note-box ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:14.2px;line-height:1.6;color:var(--ink-soft)}
+.modal-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+
+/* ============ Responsive ============ */
+@media (min-width:681px) and (max-width:1024px){
+  .tours-grid .tour-card:last-child,
+  .guides-grid .guide-card:last-child{display:grid;grid-template-columns:1.05fr 1fr;align-items:stretch}
+  .tours-grid .tour-card:last-child .tour-media,
+  .guides-grid .guide-card:last-child .guide-photo{position:relative;aspect-ratio:auto;height:100%;min-height:300px}
+  .tours-grid .tour-card:last-child .tour-media img,
+  .guides-grid .guide-card:last-child .guide-photo img{position:absolute;inset:0;width:100%;height:100%}
+  .tours-grid .tour-card:last-child .tour-body,
+  .guides-grid .guide-card:last-child .guide-body{justify-content:center}
+}
+@media (max-width:1024px){
+  .tours-grid,.tours-grid--five,.guides-grid{grid-template-columns:1fr 1fr}
+  .tours-grid--five .tour-card,.tours-grid--five .tour-card:nth-child(4),.tours-grid--five .tour-card:nth-child(5){grid-column:auto}
+  .tours-grid--five .tour-card:nth-child(4) .tour-media,.tours-grid--five .tour-card:nth-child(5) .tour-media{aspect-ratio:4/3}
+  .tours-grid .tour-card:last-child,.guides-grid .guide-card:last-child{grid-column:1 / -1}
+  .tours-grid .tour-card:last-child{max-width:none}
+  .why-grid{grid-template-columns:1fr;gap:40px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:32px}
+  .footer-grid>div:first-child{grid-column:1 / -1}
+}
+@media (max-width:900px){
+  :root{--header-h:68px}
+  .brand img{height:40px}
+  .nav-toggle{display:inline-flex}
+  .primary-nav{position:absolute;top:var(--header-h);left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:2px;margin:0;padding:12px 18px 18px;background:var(--cream);border-bottom:1px solid var(--line);box-shadow:0 18px 32px rgba(12,22,31,.12)}
+  .primary-nav.is-open{display:flex}
+  .nav-link{padding:13px 14px;border-radius:12px;font-size:16px}
+  .nav-cta{margin:8px 0 0;justify-content:center}
+  .factbar{grid-template-columns:1fr 1fr}
+  .section{padding:74px 0}
+  .section-head{margin-bottom:36px}
+  .hero{min-height:auto}
+  .hero-inner{padding:72px 24px 118px}
+  .hero-tags{margin-top:30px}
+}
+@media (max-width:420px){
+  .contact-card{padding:26px 20px}
+}
+@media (max-width:680px){
+  .container{padding:0 18px}
+  .header-inner{padding:0 18px}
+  .factbar-wrap{padding:0 18px;margin-top:-52px}
+  .factbar{grid-template-columns:1fr;padding:6px}
+  .factbar li{padding:12px 14px}
+  .tours-grid,.tours-grid--five,.guides-grid{grid-template-columns:1fr}
+  .tours-grid--five .tour-card,.tours-grid--five .tour-card:nth-child(4),.tours-grid--five .tour-card:nth-child(5){grid-column:auto}
+  .tours-grid--five .tour-card:nth-child(4) .tour-media,.tours-grid--five .tour-card:nth-child(5) .tour-media{aspect-ratio:4/3}
+  .tour-filter{gap:8px;margin-bottom:32px}
+  .filter-btn{padding:10px 14px;font-size:13.5px}
+  .tour-group + .tour-group{margin-top:52px;padding-top:44px}
+  .modal{padding:0;align-items:flex-end}
+  .modal-shell{max-height:94vh;width:100%}
+  .modal-panel{border-radius:22px 22px 0 0}
+  .modal-hero{aspect-ratio:16/10}
+  .modal-body{padding:22px 20px 30px}
+  .modal-thumbs{padding:10px 20px 0}
+  .modal-facts{grid-template-columns:1fr 1fr}
+  .two-col{grid-template-columns:1fr;gap:6px}
+  .footer-grid{grid-template-columns:1fr;gap:30px}
+  .wa-float{right:16px;bottom:16px;width:52px;height:52px}
+  .wa-float svg{width:26px;height:26px}
+  .hero-actions .btn{flex:1 1 100%}
+  .tour-actions{flex-wrap:wrap}
+  .tour-actions .btn{flex:1 1 100%}
+  .site-footer{padding:54px 0 26px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important;scroll-behavior:auto !important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="JejuVibeTour — home">
+      <img src="assets/logo.webp" alt="JejuVibeTour — Discover Jeju, Feel the Vibe" width="836" height="210">
+    </a>
+    <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Open menu">
+      <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a class="nav-link" href="#tours">Tours</a>
+      <a class="nav-link" href="#guides">Guides</a>
+      <a class="nav-link" href="#why">Why Book Direct</a>
+      <a class="nav-link" href="#faq">Good to Know</a>
+      <a class="nav-link" href="#contact">Contact</a>
+      <a class="btn btn-wa btn-sm nav-cta" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27d%20like%20to%20plan%20a%20private%20Jeju%20tour." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+        WhatsApp
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <p class="hero-eyebrow">Jeju Island · Private small-group tours</p>
+      <h1 id="hero-title">Visit Jeju.<br><em>Vibe Jeju.</em></h1>
+      <p class="hero-lead">Beyond sightseeing—uniquely crafted experiences, only with us.</p>
+      <p class="hero-sub">Private, full-day tours led by certified local guides who call Jeju home. Small groups, real places, and stories you won’t find in a guidebook.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#tours">
+          Explore Our Tours
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+        </a>
+        <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27d%20like%20to%20plan%20a%20private%20Jeju%20tour." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+          WhatsApp Inquiry
+        </a>
+        <a class="btn btn-outline" href="mailto:admin@jejuvibetour.kr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6.5 8.4 6 8.4-6"/></svg>
+          Email Us
+        </a>
+      </div>
+      <ul class="hero-tags" aria-label="At a glance">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Full-day private tours</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Hotel pick-up &amp; drop-off</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>English-speaking certified guides</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Small groups only</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= FACT BAR ================= -->
+  <div class="factbar-wrap">
+    <ul class="factbar" aria-label="Why travel with JejuVibeTour">
+      <li>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.2 7 21l5-2.6L17 21l-1.5-7.8"/></svg></span>
+        <div><strong>Certified Local Guides</strong><span>World Natural Heritage interpreters &amp; heritage experts</span></div>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <div><strong>Hotel Pick-up Included</strong><span>From Jeju City, Seogwipo, the airport, or cruise port</span></div>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 19v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V19"/><circle cx="9" cy="7" r="3.2"/><path d="M22 19v-1.5a4 4 0 0 0-3-3.87"/><path d="M16 3.6a3.2 3.2 0 0 1 0 6.2"/></svg></span>
+        <div><strong>Small Groups Only</strong><span>Private days capped at 2–5 guests</span></div>
+      </li>
+      <li>
+        <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <div><strong>Best Price Guaranteed</strong><span>Book direct — no platform markups</span></div>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ================= TOURS ================= -->
+  <section class="section" id="tours" aria-labelledby="tours-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Our Tours · 8 Experiences</p>
+        <h2 id="tours-title">Jeju Tours: Exclusive &amp; Signature</h2>
+        <p class="section-lead">Eight full-day private and small-group journeys led in English by certified local guides — three one-of-a-kind Exclusive Experiences and five Private Signature Tours across Jeju’s coast, forest, culture, and history.</p>
+      </div>
+
+      <div class="tour-filter" role="group" aria-label="Filter tours by category">
+        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Tours <span class="count">8</span></button>
+        <button class="filter-btn" type="button" data-filter="exclusive" aria-pressed="false">Exclusive Experiences <span class="count">3</span></button>
+        <button class="filter-btn" type="button" data-filter="signature" aria-pressed="false">Private Signature Tours <span class="count">5</span></button>
+      </div>
+
+      <div class="tour-groups">
+      <div class="tour-group" id="group-exclusive" data-group="exclusive" aria-labelledby="group-exclusive-title">
+        <div class="tour-group-head">
+          <h3 id="group-exclusive-title">Exclusive Experiences <span class="tour-group-count">3 tours</span></h3>
+          <p>One-of-a-kind days crafted and hosted by our own guides — you won’t find these anywhere else.</p>
+        </div>
+        <div class="tours-grid">
+
+        <!-- Tour 1: Haenyeo -->
+        <article class="tour-card">
+          <div class="tour-media">
+            <img src="assets/tour-haenyeo-1.webp" alt="Four haenyeo sea divers smiling together on the Jeju coast" width="1200" height="799">
+            <span class="tour-badge">Exclusive</span>
+          </div>
+          <div class="tour-body">
+            <h3 class="tour-title">Haenyeo for a Day: Meet, Eat &amp; Experience Jeju’s Sea Women</h3>
+            <p class="tour-desc">Discover the living heritage of Jeju’s haenyeo on an immersive full-day tour. Visit a traditional sea-women’s village on the west coast, meet a real haenyeo, cook together, and share a seaweed bibimbap lunch while learning about a UNESCO-recognized culture.</p>
+            <ul class="tour-meta" aria-label="Tour facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 hrs</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l3.5-3.5"/></svg>Easy</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V19"/><circle cx="9" cy="7" r="3.2"/><path d="M22 19v-1.5a4 4 0 0 0-3-3.87"/><path d="M16 3.6a3.2 3.2 0 0 1 0 6.2"/></svg>1–2 guests</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-3.4 4.4-5 8-5s6.5 1.6 8 5"/></svg>Ages 6–85</li>
+            </ul>
+            <div class="tour-price">
+              <span class="price-line"><span class="amount">From USD 175</span><span class="unit">/ adult</span></span>
+              <small>Up to 2 guests · USD 50 per extra guest (groups of 3+ on request)</small>
+            </div>
+            <div class="tour-actions">
+              <button class="btn btn-dark btn-sm" type="button" data-modal="tour-haenyeo">View Details</button>
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821062165020&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Haenyeo%20for%20a%20Day%20tour." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about Haenyeo for a Day">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tour 2: Onggi -->
+        <article class="tour-card">
+          <div class="tour-media">
+            <img src="assets/tour-onggi-1.webp" alt="Master Kim Jeong-keun working among traditional Jeju onggi jars" width="773" height="515">
+            <span class="tour-badge">Exclusive</span>
+          </div>
+          <div class="tour-body">
+            <h3 class="tour-title">Jeju Onggi Masterclass</h3>
+            <p class="tour-desc">Immerse yourself in Jeju’s volcanic culture and ancient pottery heritage—a guided walk through Sanyang Gotjawal forest, organic tea at O’sulloc, and a 3-hour masterclass with an Intangible Cultural Heritage Master.</p>
+            <ul class="tour-meta" aria-label="Tour facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 hrs</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l3.5-3.5"/></svg>Easy</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V19"/><circle cx="9" cy="7" r="3.2"/><path d="M22 19v-1.5a4 4 0 0 0-3-3.87"/><path d="M16 3.6a3.2 3.2 0 0 1 0 6.2"/></svg>1–4 guests</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-3.4 4.4-5 8-5s6.5 1.6 8 5"/></svg>Ages 0–100</li>
+            </ul>
+            <div class="tour-price">
+              <span class="price-line"><span class="amount">From USD 550</span><span class="unit">/ group</span></span>
+              <small>Base rate covers up to 2 guests · USD 80 per extra guest (max 4)</small>
+            </div>
+            <div class="tour-actions">
+              <button class="btn btn-dark btn-sm" type="button" data-modal="tour-onggi">View Details</button>
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Jeju%20Onggi%20Masterclass." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about Jeju Onggi Masterclass">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tour 3: Farm-to-Table -->
+        <article class="tour-card">
+          <div class="tour-media">
+            <img src="assets/tour-farm-1.webp" alt="A local Jeju mother holding freshly picked flowers in her garden" width="1200" height="900">
+            <span class="tour-badge">Exclusive</span>
+          </div>
+          <div class="tour-body">
+            <h3 class="tour-title">Jeju Farm-to-Table: Cook with a Jeju Mom</h3>
+            <p class="tour-desc">Spend a slow, relaxed day with a local Jeju mother: a gentle village walk, a flower-garden welcome drink, seasonal herb harvesting, hands-on cooking, and Manjanggul Lava Tube—away from the busy tourist routes.</p>
+            <ul class="tour-meta" aria-label="Tour facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 hrs</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l3.5-3.5"/></svg>Easy</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V19"/><circle cx="9" cy="7" r="3.2"/><path d="M22 19v-1.5a4 4 0 0 0-3-3.87"/><path d="M16 3.6a3.2 3.2 0 0 1 0 6.2"/></svg>2–5 guests</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-3.4 4.4-5 8-5s6.5 1.6 8 5"/></svg>Ages 2–100</li>
+            </ul>
+            <div class="tour-price">
+              <span class="price-line"><span class="amount">From USD 430</span><span class="unit">/ group</span></span>
+              <small>Minimum 2 guests · USD 40 per extra person (max 5)</small>
+            </div>
+            <div class="tour-actions">
+              <button class="btn btn-dark btn-sm" type="button" data-modal="tour-farm">View Details</button>
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821037205141&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Jeju%20Farm-to-Table%20tour%20with%20a%20Jeju%20Mom." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about Jeju Farm-to-Table">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        </div>
+      </div>
+
+      <div class="tour-group" id="group-signature" data-group="signature" aria-labelledby="group-signature-title">
+        <div class="tour-group-head">
+          <h3 id="group-signature-title">Private Signature Tours <span class="tour-group-count">5 tours</span></h3>
+          <p>Our most-loved days around Jeju’s east coast, forest, culture, and history — private, personal, and fully guided in English.</p>
+        </div>
+        <div class="tours-grid tours-grid--five">
+
+        <!-- Private Shore Excursion: Jeju East Coast Wonders -->
+        <article class="tour-card">
+          <div class="tour-media">
+            <img src="assets/tour-shore-1.webp" alt="Inside Manjanggul Lava Tube, a lit walkway leads beneath towering volcanic rock walls" width="1200" height="800">
+            <span class="tour-badge tour-badge--signature">Signature</span>
+          </div>
+          <div class="tour-body">
+            <h3 class="tour-title">Private Shore Excursion: Jeju East Coast Wonders</h3>
+            <p class="tour-desc">A cruise-friendly day on Jeju’s east coast — the Haenyeo Museum, the UNESCO-listed Manjanggul Lava Tube, and the emerald waters of Hamdeok Beach, with a pier start and an on-time return to your ship.</p>
+            <ul class="tour-meta" aria-label="Tour facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 hrs</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l3.5-3.5"/></svg>Medium</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V19"/><circle cx="9" cy="7" r="3.2"/><path d="M22 19v-1.5a4 4 0 0 0-3-3.87"/><path d="M16 3.6a3.2 3.2 0 0 1 0 6.2"/></svg>1–7 guests</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-3.4 4.4-5 8-5s6.5 1.6 8 5"/></svg>Ages 0–100</li>
+            </ul>
+            <div class="tour-price">
+              <span class="price-line"><span class="amount">From USD 350</span><span class="unit">/ group</span></span>
+              <small>Private tour for up to 7 guests · starts and ends at the cruise pier</small>
+            </div>
+            <div class="tour-actions">
+              <button class="btn btn-dark btn-sm" type="button" data-modal="tour-shore">View Details</button>
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Private%20Shore%20Excursion%20%28Jeju%20East%20Coast%20Wonders%29%20tour." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about Private Shore Excursion: Jeju East Coast Wonders">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Jeju Eco Tour: Oreum &amp; Gotjawal Forest -->
+        <article class="tour-card">
+          <div class="tour-media">
+            <img src="assets/tour-eco-1.webp" alt="A mossy trail winding through the Gotjawal forest on Jeju’s lava terrain" width="1200" height="800">
+            <span class="tour-badge tour-badge--signature">Signature</span>
+          </div>
+          <div class="tour-body">
+            <h3 class="tour-title">Jeju Eco Tour: Oreum &amp; Gotjawal Forest</h3>
+            <p class="tour-desc">A premium, educational journey through Jeju’s World Natural Heritage — led by a certified UNESCO Natural Heritage Interpreter. Climb Yongnuni Oreum, walk the ancient Gyorae Gotjawal forest, and unwind at Hamdeok Beach.</p>
+            <ul class="tour-meta" aria-label="Tour facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 hrs</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l3.5-3.5"/></svg>Medium</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V19"/><circle cx="9" cy="7" r="3.2"/><path d="M22 19v-1.5a4 4 0 0 0-3-3.87"/><path d="M16 3.6a3.2 3.2 0 0 1 0 6.2"/></svg>1–7 guests</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-3.4 4.4-5 8-5s6.5 1.6 8 5"/></svg>Ages 0–100</li>
+            </ul>
+            <div class="tour-price">
+              <span class="price-line"><span class="amount">From USD 350</span><span class="unit">/ group</span></span>
+              <small>Private group · up to 7 guests · lunch and drinks not included</small>
+            </div>
+            <div class="tour-actions">
+              <button class="btn btn-dark btn-sm" type="button" data-modal="tour-eco">View Details</button>
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Jeju%20Eco%20Tour%20%28Oreum%20%26%20Gotjawal%20Forest%29." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about Jeju Eco Tour: Oreum and Gotjawal Forest">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Colors of Jeju: Reds, Greens, and Gold -->
+        <article class="tour-card">
+          <div class="tour-media">
+            <img src="assets/tour-colors-1.webp" alt="Three-panel collage of a Jeju sunset over the sea, a black stone wall beside yellow flowers, and a thatched-roof village lane" width="1024" height="1024">
+            <span class="tour-badge tour-badge--signature">Signature</span>
+          </div>
+          <div class="tour-body">
+            <h3 class="tour-title">Colors of Jeju: Reds, Greens, and Gold</h3>
+            <p class="tour-desc">Jeju’s winter palette in one day — tangerine picking, the Eoseungsaengak trail on Hallasan, a seasonal seafood lunch, the reds of Camellia Hill, and a warming traditional tea ceremony.</p>
+            <ul class="tour-meta" aria-label="Tour facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 hrs</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l3.5-3.5"/></svg>Easy</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V19"/><circle cx="9" cy="7" r="3.2"/><path d="M22 19v-1.5a4 4 0 0 0-3-3.87"/><path d="M16 3.6a3.2 3.2 0 0 1 0 6.2"/></svg>1–7 guests</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-3.4 4.4-5 8-5s6.5 1.6 8 5"/></svg>Ages 0–100</li>
+            </ul>
+            <div class="tour-price">
+              <span class="price-line"><span class="amount">From USD 350</span><span class="unit">/ group</span></span>
+              <small>Private group · up to 7 guests · winter seasonal tour (2025–26)</small>
+            </div>
+            <div class="tour-actions">
+              <button class="btn btn-dark btn-sm" type="button" data-modal="tour-colors">View Details</button>
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Colors%20of%20Jeju%3A%20Reds%2C%20Greens%2C%20and%20Gold%20tour." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about Colors of Jeju: Reds, Greens, and Gold">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Jeju’s Journey to Peace: From Tragedy to Tranquility -->
+        <article class="tour-card">
+          <div class="tour-media">
+            <img src="assets/tour-shore-6.webp" alt="The curved concrete building of the Jeju 4.3 Peace Park under a cloudy sky" width="1200" height="800">
+            <span class="tour-badge tour-badge--signature">Signature</span>
+          </div>
+          <div class="tour-body">
+            <h3 class="tour-title">Jeju’s Journey to Peace: From Tragedy to Tranquility</h3>
+            <p class="tour-desc">Go beyond the volcanic peaks and beaches to explore the profound human story of Jeju — the 4.3 Peace Park, Seongeup Folk Village, Dongmoon Market, and the island’s ancient government centre at Gwan-deok-jeong and Mokgwana.</p>
+            <ul class="tour-meta" aria-label="Tour facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 hrs</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l3.5-3.5"/></svg>Easy</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V19"/><circle cx="9" cy="7" r="3.2"/><path d="M22 19v-1.5a4 4 0 0 0-3-3.87"/><path d="M16 3.6a3.2 3.2 0 0 1 0 6.2"/></svg>1–7 guests</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-3.4 4.4-5 8-5s6.5 1.6 8 5"/></svg>Ages 0–100</li>
+            </ul>
+            <div class="tour-price">
+              <span class="price-line"><span class="amount">From USD 350</span><span class="unit">/ group</span></span>
+              <small>Private group · up to 7 guests · lunch and drinks not included</small>
+            </div>
+            <div class="tour-actions">
+              <button class="btn btn-dark btn-sm" type="button" data-modal="tour-peace">View Details</button>
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20Jeju%27s%20Journey%20to%20Peace%3A%20From%20Tragedy%20to%20Tranquility%20tour." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about Jeju’s Journey to Peace: From Tragedy to Tranquility">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- The Heritage of Jeju: Volcanic Wonders &amp; Living Culture -->
+        <article class="tour-card">
+          <div class="tour-media">
+            <img src="assets/tour-heritage-1.webp" alt="Three guests walking the stone steps along Seongsan Ilchulbong’s crater ridge" width="1408" height="736">
+            <span class="tour-badge tour-badge--signature">Signature</span>
+          </div>
+          <div class="tour-body">
+            <h3 class="tour-title">The Heritage of Jeju: Volcanic Wonders &amp; Living Culture</h3>
+            <p class="tour-desc">Jeju’s east coast at its best — hike Seongsan Ilchulbong (UNESCO), meet the story of the haenyeo at the Haenyeo Museum, walk the ancient Bijarim Forest, and descend into Manjanggul Lava Tube.</p>
+            <ul class="tour-meta" aria-label="Tour facts">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 hrs</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15a8 8 0 1 1 16 0"/><path d="M12 15l3.5-3.5"/></svg>Medium</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V19"/><circle cx="9" cy="7" r="3.2"/><path d="M22 19v-1.5a4 4 0 0 0-3-3.87"/><path d="M16 3.6a3.2 3.2 0 0 1 0 6.2"/></svg>1–7 guests</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-3.4 4.4-5 8-5s6.5 1.6 8 5"/></svg>Ages 0–100</li>
+            </ul>
+            <div class="tour-price">
+              <span class="price-line"><span class="amount">From USD 350</span><span class="unit">/ group</span></span>
+              <small>Private group · up to 7 guests · lunch and drinks not included</small>
+            </div>
+            <div class="tour-actions">
+              <button class="btn btn-dark btn-sm" type="button" data-modal="tour-heritage">View Details</button>
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20The%20Heritage%20of%20Jeju%3A%20Volcanic%20Wonders%20%26%20Living%20Culture%20tour." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about The Heritage of Jeju: Volcanic Wonders and Living Culture">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </article>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GUIDES ================= -->
+  <section class="section section-alt" id="guides" aria-labelledby="guides-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Meet Our Guides</p>
+        <h2 id="guides-title">Meet Our Guides</h2>
+        <p class="section-lead">Every JejuVibeTour day is led by one of our three local guides—certified, English-speaking, and genuinely in love with the island.</p>
+      </div>
+
+      <div class="guides-grid">
+
+        <article class="guide-card">
+          <div class="guide-photo">
+            <img src="assets/guide-yolly.webp" alt="YongChan Choi (Yolly) smiling in a tangerine grove in Jeju" width="570" height="713">
+          </div>
+          <div class="guide-body">
+            <h3 class="guide-name">YongChan CHOI (Yolly)</h3>
+            <p class="guide-role">Historian · Author · Foodie</p>
+            <div class="guide-bio">
+              <p>Hello! Before becoming a full-time guide, I worked at a local history research foundation—an experience that gave me a deep appreciation for Jeju’s history, character, and cultural identity, which I love sharing with travelers from around the world.</p>
+              <p>I’m also a passionate hiker, cyclist, and published author of <em>Living for Leaving</em> (《떠나기 위한 삶》), a travel essay about my hiking and cycling journeys at home and abroad. (<a href="https://litt.ly/livingforleaving_/sale/cdvsMq2" target="_blank" rel="noopener">eBook: litt.ly/livingforleaving_</a>)</p>
+              <p>As a serious foodie, I also hold a Craftsman Cook Certification and love leading guests to authentic local flavors. I look forward to welcoming you to Jeju and sharing its stories, landscapes, and tastes.</p>
+            </div>
+            <a class="book-card" href="https://litt.ly/livingforleaving_/sale/cdvsMq2" target="_blank" rel="noopener" aria-label="Living for Leaving (《떠나기 위한 삶》) — get the eBook on litt.ly">
+              <img class="book-cover" src="assets/book-cover.jpg" alt="Book cover of Living for Leaving (《떠나기 위한 삶》) by YongChan Choi" width="700" height="946">
+              <span class="book-info">
+                <span class="book-kicker">Yolly’s book · eBook</span>
+                <span class="book-title">Living for Leaving</span>
+                <span class="book-sub">《떠나기 위한 삶》</span>
+                <span class="book-cta">Get the eBook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+              </span>
+            </a>
+            <ul class="guide-tags" aria-label="Specialties">
+              <li>Jeju history</li><li>Hallasan hikes</li><li>Craftsman Cook</li><li>Published author</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card">
+          <div class="guide-photo">
+            <img src="assets/guide-jessica.webp" alt="YoungJoo Jun (Jessica) smiling at a café table" width="800" height="1000">
+          </div>
+          <div class="guide-body">
+            <h3 class="guide-name">YoungJoo Jun (Jessica)</h3>
+            <p class="guide-role">Certified World Natural Heritage Interpreter</p>
+            <div class="guide-bio">
+              <p>Hi there! I’m Jessica, a certified World Natural Heritage Interpreter who has called Jeju home for the past 16 years. Living here with my British husband and our dog, Minnie, has given me a unique, multicultural perspective on the island’s life and traditions.</p>
+              <p>My tours go beyond the typical guidebook: I offer deep insights into Jeju’s mysterious geology and culture through engaging storytelling. Whether we’re hiking up a volcanic oreum on a sunny day or enjoying a scenic coastal drive with a stop at a cozy local café when it’s cloudy, I tailor every journey to fit the island’s ever-changing mood. Join me for a relaxing walk to hear the “real” stories of Jeju—I can’t wait to share this beautiful island with you!</p>
+            </div>
+            <ul class="guide-tags" aria-label="Specialties">
+              <li>World Natural Heritage</li><li>Oreum hikes</li><li>Storytelling</li><li>Slow travel</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card">
+          <div class="guide-photo">
+            <img src="assets/guide-han.webp" alt="Myung Hwan Oh (Han) sitting on a mountain ridge" width="800" height="1000">
+          </div>
+          <div class="guide-body">
+            <h3 class="guide-name">Myung Hwan OH (Han)</h3>
+            <p class="guide-role">Local Host · Storyteller</p>
+            <div class="guide-bio">
+              <p>Annyeonghaseyo! I was born in Seoul, but today I call Jeju Island my home, where I live with my family. After leaving the fast-paced life of the city, I fell in love with Jeju’s peaceful nature, vibrant culture, and the warmth of its people. Now, one of my greatest joys is sharing this special place with travelers from all over the world.</p>
+              <p>My goal is to make your journey in Jeju not just a trip, but a truly meaningful experience you will always remember. With warmth and care, I look forward to welcoming you to my island home. Gamsahamnida!</p>
+            </div>
+            <ul class="guide-tags" aria-label="Specialties">
+              <li>Nature &amp; culture</li><li>Family friendly</li><li>Local insider</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY BOOK DIRECT ================= -->
+  <section class="section why" id="why" aria-labelledby="why-title">
+    <div class="container">
+      <div class="why-grid">
+        <div>
+          <p class="eyebrow">Why JejuVibeTour · Book Directly</p>
+          <h2 id="why-title">Why book directly with us?</h2>
+          <p class="section-lead">When you write to us, you reach the guide who will spend the day with you—not a call centre. No platform fees, no middlemen: just a personal plan shaped around your pace and the island’s mood.</p>
+          <ol class="feature-list" style="list-style:none">
+            <li>
+              <span class="feature-num" aria-hidden="true">01</span>
+              <div><strong>Best Price Guaranteed</strong><p>Booking direct means no online-platform markups. What you see is the local price.</p></div>
+            </li>
+            <li>
+              <span class="feature-num" aria-hidden="true">02</span>
+              <div><strong>Talk to Your Guide</strong><p>Questions, custom dates, and special requests go straight to our local team on WhatsApp.</p></div>
+            </li>
+            <li>
+              <span class="feature-num" aria-hidden="true">03</span>
+              <div><strong>Private &amp; Flexible</strong><p>Every tour is private or small-group, and we adapt each day to the weather and to you.</p></div>
+            </li>
+            <li>
+              <span class="feature-num" aria-hidden="true">04</span>
+              <div><strong>Local, Certified Experts</strong><p>English-speaking guides with deep roots in Jeju’s history, nature, and food.</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="contact-card" id="contact" aria-labelledby="contact-title">
+          <p class="eyebrow">WhatsApp · Email</p>
+          <h3 id="contact-title">Plan your Jeju day</h3>
+          <p>Tell us your dates, group size, and which tour catches your eye. We’ll reply with availability and a simple next step.</p>
+          <div class="contact-actions">
+            <a class="btn btn-wa btn-block" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27d%20like%20to%20plan%20a%20private%20Jeju%20tour." target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+              WhatsApp · +82 10 3485 8818
+            </a>
+            <a class="btn btn-outline-dark btn-block" href="mailto:admin@jejuvibetour.kr">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6.5 8.4 6 8.4-6"/></svg>
+              admin@jejuvibetour.kr
+            </a>
+          </div>
+          <p class="contact-note">Jeju time · KST (UTC+9) — send us a message anytime.</p>
+          <p class="contact-note contact-ig">Follow our Jeju days on Instagram · <a href="https://www.instagram.com/jejuvibe_tour/" target="_blank" rel="noopener">@jejuvibe_tour</a></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Good to Know</p>
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <p class="section-lead">The questions we hear most about our tours and days on the island—answered in advance.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How do I book a tour?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Message us on WhatsApp at +82 10 3485 8818 or email admin@jejuvibetour.kr with your dates, group size, and the tour you’re interested in. We’ll reply with availability and a simple next step—no platform fees, no middlemen.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>How big will my group be?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Every tour is private or small-group. Exclusive Experiences are private days for 1–5 guests depending on the tour (Haenyeo for a Day 1–2, Onggi Masterclass 1–4, Farm-to-Table 2–5). Private Signature Tours are private groups of up to 7 guests.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Are lunch and drinks included?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Lunch is included on the Haenyeo for a Day and Farm-to-Table tours (drinks are not). On our Private Signature Tours, lunch and drinks are not included—your guide will stop at a local restaurant or market where you can choose your own meal, and dietary needs can be arranged in advance.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What happens if it rains?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Jeju’s weather can change quickly, and we adapt each day to conditions. In case of heavy rain or unsafe weather, the tour may be canceled or rescheduled for your safety, and we’ll arrange the best alternative with you.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What should I wear?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Comfortable walking shoes and layers for changing island weather. Sunscreen, a hat, and water are recommended. In winter, bring warm thermal layers, a windproof jacket, a hat, and gloves—coastal and mountain areas can be windy and cold.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Who are the haenyeo?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Haenyeo are Jeju’s traditional female free divers who harvest seafood without oxygen tanks. Their unique culture is recognized as UNESCO Intangible Cultural Heritage.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Will we meet a real haenyeo?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Yes. You will meet an active or retired haenyeo who will share her personal experiences, traditions, and daily life during a Q&amp;A session.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Is the Q&amp;A session in English?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Yes. Your guide will interpret between English and Korean throughout the session, so you can ask questions freely.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I try diving with the haenyeo?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Depending on the season, weather, sea conditions, and availability, guests may join a beginner-friendly haenyeo experience (June–October, additional fee). If conditions are unsuitable, it will be replaced with another cultural activity, such as a traditional accessory-making workshop.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need to know how to swim?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>No. Swimming is not required for the cultural workshop. If a diving experience is available, safety instructions will be provided and the activity is designed for beginners—basic comfort in the water is recommended.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Is the tour suitable for children?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Yes. Children are welcome, and the cultural activities are family-friendly. Some water activities may have age or height restrictions.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What kind of food will we make on the Farm-to-Table tour?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>The menu changes seasonally based on fresh ingredients from the garden. You’ll prepare authentic Jeju-style home cooking using locally grown vegetables and herbs.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Is the Farm-to-Table experience suitable for children and families?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Yes. Families are welcome. Children can enjoy exploring the garden, harvesting vegetables, and participating in simple cooking activities.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What should I bring to the Farm-to-Table tour?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>Please wear comfortable clothes and walking shoes. Sunscreen, a hat, and a light jacket are recommended depending on the weather. An apron and cooking equipment will be provided.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">JEJU VIBE TOUR</p>
+        <p class="footer-tag">Discover Jeju, Feel the Vibe</p>
+        <p class="footer-about">Private, small-group tours of Jeju Island led by local, English-speaking guides. Your premium travel partner for curated, personally guided experiences.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#tours">Tours — Exclusive &amp; Signature</a></li>
+          <li><a href="#guides">Meet Our Guides</a></li>
+          <li><a href="#why">Why Book Direct</a></li>
+          <li><a href="#faq">Good to Know</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            <a href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27d%20like%20to%20plan%20a%20private%20Jeju%20tour." target="_blank" rel="noopener">WhatsApp · +82 10 3485 8818</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6.5 8.4 6 8.4-6"/></svg>
+            <a href="mailto:admin@jejuvibetour.kr">admin@jejuvibetour.kr</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            <a href="https://www.instagram.com/jejuvibe_tour/" target="_blank" rel="noopener">Instagram · @jejuvibe_tour</a>
+          </li>
+        </ul>
+        <address class="footer-address">
+          JejuVibeTour (제주느낌여행)<br>
+          601, 1192 Jungang-ro, Ilsandong-gu,<br>
+          Goyang-si, Gyeonggi-do 10414, Republic of Korea<br>
+          Business Registration No. 638-23-02160
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Copyright © 2025-2026 JejuVibeTour. All rights reserved.</span>
+      <span>Jeju Island, Republic of Korea</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="wa-float" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27d%20like%20to%20plan%20a%20private%20Jeju%20tour." target="_blank" rel="noopener" aria-label="Chat with JejuVibeTour on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+</a>
+
+<!-- ================= MODAL: HAENYEO ================= -->
+<div class="modal" id="tour-haenyeo" role="dialog" aria-modal="true" aria-labelledby="tour-haenyeo-title" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-shell">
+    <button class="modal-close" type="button" data-close aria-label="Close details">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="modal-panel">
+      <img class="modal-hero" src="assets/tour-haenyeo-1.webp" alt="Four haenyeo sea divers smiling together on the Jeju coast" width="1200" height="799" data-gallery-main>
+      <div class="modal-thumbs" role="group" aria-label="Tour photo gallery">
+        <button class="thumb is-active" type="button" data-src="assets/tour-haenyeo-1.webp" data-alt="Four haenyeo sea divers smiling together on the Jeju coast"><img src="assets/tour-haenyeo-1.webp" alt="Haenyeo divers on the coast" width="1200" height="799"></button>
+        <button class="thumb" type="button" data-src="assets/tour-haenyeo-2.webp" data-alt="Guests and a haenyeo diver together at the coast"><img src="assets/tour-haenyeo-2.webp" alt="Guests with a haenyeo" width="1200" height="799"></button>
+        <button class="thumb" type="button" data-src="assets/tour-haenyeo-3.webp" data-alt="A haenyeo diver holding up fresh catch in the sea"><img src="assets/tour-haenyeo-3.webp" alt="Haenyeo holding fresh catch" width="740" height="493"></button>
+        <button class="thumb" type="button" data-src="assets/tour-haenyeo-4.webp" data-alt="Haenyeo divers in the sea with their orange floats"><img src="assets/tour-haenyeo-4.webp" alt="Haenyeo divers with floats" width="900" height="1200"></button>
+        <button class="thumb" type="button" data-src="assets/tour-haenyeo-5.webp" data-alt="A haenyeo with her basket on the rocks by the sea"><img src="assets/tour-haenyeo-5.webp" alt="Haenyeo with basket on the rocks" width="960" height="1200"></button>
+        <button class="thumb" type="button" data-src="assets/tour-haenyeo-6.webp" data-alt="A haenyeo in a pink diving suit on a scooter under a pavilion"><img src="assets/tour-haenyeo-6.webp" alt="Haenyeo on a scooter" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-haenyeo-7.webp" data-alt="A haenyeo holding up an octopus"><img src="assets/tour-haenyeo-7.webp" alt="Haenyeo holding an octopus" width="799" height="1200"></button>
+        <button class="thumb" type="button" data-src="assets/tour-haenyeo-8.webp" data-alt="Guests walking across a lawn in a Jeju village"><img src="assets/tour-haenyeo-8.webp" alt="Village walk with guests" width="562" height="1000"></button>
+      </div>
+      <div class="modal-body">
+        <p class="eyebrow">Exclusive Tour · Jeju Island</p>
+        <h3 id="tour-haenyeo-title">Haenyeo for a Day: Meet, Eat &amp; Experience Jeju’s Sea Women</h3>
+        <p class="modal-lead">Discover the living heritage of Jeju’s haenyeo on an immersive full-day tour with a local guide—visit a traditional sea-women’s village on the west coast, meet a real haenyeo, cook and share lunch together, and witness a UNESCO-recognized culture up close.</p>
+        <ul class="modal-facts">
+          <li><span>Duration</span><strong>8 hrs</strong></li>
+          <li><span>Difficulty</span><strong>Easy</strong></li>
+          <li><span>Group size</span><strong>1–2 guests</strong></li>
+          <li><span>Age range</span><strong>6–85 years</strong></li>
+        </ul>
+        <div class="modal-price"><span class="amount">From USD 175</span><span class="unit">/ adult</span></div>
+        <p class="modal-price-note">Up to 2 guests in the booking system · USD 50 per extra guest (groups of 3+ on request)</p>
+
+        <h4>Overview</h4>
+        <p>Visit a traditional haenyeo village on Jeju’s west coast, explore the working area of active divers, and see locations featured in Netflix’s <em>Our Blues</em>. Meet a real haenyeo, enjoy a hands-on cooking experience, and share a delicious seaweed bibimbap lunch while learning about Jeju’s UNESCO-recognized sea-women culture.</p>
+        <p>From June to October, guests can join an optional guided haenyeo diving experience in shallow coastal waters with an active diver (additional fee). From November to May, the afternoon is replaced with another authentic local experience or nearby sightseeing.</p>
+        <p>Return to your hotel with unforgettable memories and a genuine connection to Jeju’s most remarkable living tradition.</p>
+
+        <h4>Itinerary</h4>
+        <ol class="timeline">
+          <li><span class="t">09:00</span><span class="h">Tour Start &amp; Pick-up</span><p>Departure from your accommodation (Jeju City or Seogwipo), the cruise ship port, or the airport.</p></li>
+          <li><span class="t">10:00</span><span class="h">Meet a Haenyeo &amp; Haenyeo Village Walk</span><p>Meet a real haenyeo and hear her stories. Explore a traditional haenyeo village on Jeju’s west coast, visit the working area of active divers, and see locations featured in Netflix’s <em>Our Blues</em>.</p></li>
+          <li><span class="t">11:00</span><span class="h">Cooking Class and Local Lunch</span><p>Enjoy a hands-on cooking experience preparing a traditional meal, then share a delicious homemade lunch with the haenyeo.</p></li>
+          <li><span class="t">13:00</span><span class="h">Seasonal Experience</span><p>From June to October, join an optional guided haenyeo diving experience in shallow coastal waters (additional fee). From November to May, enjoy an alternative local experience or nearby sightseeing.</p></li>
+          <li><span class="t">16:00</span><span class="h">Return Transfer</span><p>Relax on the drive back to your hotel.</p></li>
+          <li><span class="t">17:00</span><span class="h">Tour Concludes &amp; Drop-off</span><p>Transfer back to your accommodation, the cruise ship port, or the airport.</p></li>
+        </ol>
+
+        <div class="two-col" style="margin-top:8px">
+          <div>
+            <h4>What’s included</h4>
+            <ul class="tick-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Professional, English-speaking local guide with geological, historical, and cultural insights throughout the day</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Comfortable air-conditioned vehicle for the entire itinerary (including fuel and parking)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Admission fees</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Craft experience (optional diving experience at extra cost)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Lunch (drinks not included)</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Not included</h4>
+            <ul class="cross-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Gratuities / tips (at your discretion)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Personal expenses (souvenirs, extra snacks, drinks, shopping)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Travel insurance — guests are strongly advised to arrange their own comprehensive cover before the trip</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <h4>Good to know</h4>
+          <ul>
+            <li>For groups of three or more, additional guests are USD 50 each — please contact us on WhatsApp to arrange.</li>
+            <li>The optional guided diving experience runs June–October and is at an additional fee, depending on weather and sea conditions.</li>
+            <li>Pick-up is available from your accommodation in Jeju City or Seogwipo, the cruise ship port, or the airport.</li>
+          </ul>
+        </div>
+
+        <div class="modal-cta">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821062165020&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Haenyeo%20for%20a%20Day%20tour." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            WhatsApp inquiry
+          </a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20Haenyeo%20for%20a%20Day%20tour">Email inquiry</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= MODAL: ONGGI ================= -->
+<div class="modal" id="tour-onggi" role="dialog" aria-modal="true" aria-labelledby="tour-onggi-title" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-shell">
+    <button class="modal-close" type="button" data-close aria-label="Close details">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="modal-panel">
+      <img class="modal-hero" src="assets/tour-onggi-1.webp" alt="Master Kim Jeong-keun working among traditional Jeju onggi jars" width="773" height="515" data-gallery-main>
+      <div class="modal-thumbs" role="group" aria-label="Tour photo gallery">
+        <button class="thumb is-active" type="button" data-src="assets/tour-onggi-1.webp" data-alt="Master Kim Jeong-keun working among traditional Jeju onggi jars"><img src="assets/tour-onggi-1.webp" alt="Master Kim in the onggi workshop" width="773" height="515"></button>
+        <button class="thumb" type="button" data-src="assets/tour-onggi-2.webp" data-alt="Entrance to a traditional Jeju stone kiln"><img src="assets/tour-onggi-2.webp" alt="Traditional stone kiln" width="1000" height="668"></button>
+        <button class="thumb" type="button" data-src="assets/tour-onggi-3.webp" data-alt="Onggi jars drying outside the workshop"><img src="assets/tour-onggi-3.webp" alt="Onggi jars outside the workshop" width="1200" height="801"></button>
+        <button class="thumb" type="button" data-src="assets/tour-onggi-4.webp" data-alt="Shelves of finished onggi pottery"><img src="assets/tour-onggi-4.webp" alt="Shelves of finished onggi" width="1200" height="801"></button>
+        <button class="thumb" type="button" data-src="assets/tour-onggi-5.webp" data-alt="Flames inside a wood-fired stone kiln"><img src="assets/tour-onggi-5.webp" alt="Wood fire in the kiln" width="1200" height="801"></button>
+        <button class="thumb" type="button" data-src="assets/tour-onggi-6.webp" data-alt="A finished Jeju onggi jar"><img src="assets/tour-onggi-6.webp" alt="Finished onggi jar" width="800" height="1200"></button>
+      </div>
+      <div class="modal-body">
+        <p class="eyebrow">Exclusive Tour · Jeju Island</p>
+        <h3 id="tour-onggi-title">Jeju Onggi Masterclass</h3>
+        <p class="modal-lead">Immerse yourself in Jeju’s rich volcanic culture and ancient pottery heritage on a private, full-day cultural journey—ending with an exclusive 3-hour masterclass with an Intangible Cultural Heritage Master.</p>
+        <ul class="modal-facts">
+          <li><span>Duration</span><strong>8 hrs</strong></li>
+          <li><span>Difficulty</span><strong>Easy</strong></li>
+          <li><span>Group size</span><strong>1–4 guests</strong></li>
+          <li><span>Age range</span><strong>0–100 years</strong></li>
+        </ul>
+        <div class="modal-price"><span class="amount">From USD 550</span><span class="unit">/ group</span></div>
+        <p class="modal-price-note">Base rate covers up to 2 guests · USD 80 per extra guest (max 4)</p>
+
+        <h4>Overview</h4>
+        <p>Guided by an experienced local expert, you will explore the Sanyang Gotjawal forest and taste organic green tea at the O’sulloc Tea Museum before heading to the heart of Jeju’s craftsmanship: an exclusive 3-hour masterclass with an Intangible Cultural Heritage Master. Discover the art of Jeju Onggi—glaze-free, breathing pottery crafted purely from volcanic ash soil and wood-fired in traditional stone kilns.</p>
+        <p><strong>Meet Your Master — Master Kim Jeong-keun.</strong> Designated in 2014 as Jeju Intangible Cultural Heritage No. 14, Master Kim has dedicated decades to preserving Jeju’s ancient stone kilns and traditional glaze-free firing techniques. Having hosted numerous solo and invitational exhibitions, he is one of Korea’s foremost experts in traditional pottery heritage.</p>
+
+        <h4>Itinerary</h4>
+        <ol class="timeline">
+          <li><span class="t">09:00 – 10:00</span><span class="h">Pick-up</span><p>We’ll collect you from your accommodation in Jeju City or Seogwipo, the cruise ship port, or the airport.</p></li>
+          <li><span class="t">10:00 – 11:00</span><span class="h">Forest Trekking</span><p>Take a guided walk through a forest formed on volcanic rocks, and discover the origin of the rich volcanic soil that fuels Jeju’s pottery traditions.</p></li>
+          <li><span class="t">11:15 – 12:15</span><span class="h">O’sulloc Tea Museum</span><p>Stroll through organic tea fields cultivated in volcanic soil and learn about Jeju’s premium tea culture.</p></li>
+          <li><span class="t">12:30 – 13:30</span><span class="h">Lunch</span><p>An authentic local meal (e.g., black pork or seasonal fish) at a curated local restaurant. (Lunch cost excluded.)</p></li>
+          <li><span class="t">13:45 – 16:30</span><span class="h">Jeju Onggi Masterclass</span>
+            <span class="sub"><b>Part 1 · Kiln Tour &amp; Docent</b> — Explore traditional stone kilns (Norang-gul and Geomeun-gul) and learn about the historical and scientific value of glaze-free onggi.</span>
+            <span class="sub"><b>Part 2 · Hands-on Pottery Class</b> — Shape volcanic clay on a potter’s wheel under the Master’s 1-on-1 instruction.</span>
+            <span class="sub"><b>Part 3 · Visiting the Master’s Gallery</b></span>
+          </li>
+          <li><span class="t">16:30 – 17:00</span><span class="h">Return &amp; Hotel Drop-off</span><p>Relax on the drive back to your accommodation.</p></li>
+        </ol>
+
+        <div class="two-col" style="margin-top:8px">
+          <div>
+            <h4>What’s included</h4>
+            <ul class="tick-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Private guide</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Workshop equipment</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Private transportation</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Not included</h4>
+            <ul class="cross-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Food, drinks &amp; snacks</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Forest admission tickets</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <h4>Good to know</h4>
+          <ul>
+            <li>For a more in-depth or extended workshop (multi-day, weeks, or months), contact us for a customized program.</li>
+            <li>For groups of more than 4 people, please contact us on WhatsApp.</li>
+            <li>Art lovers may replace the forest trek with a visit to the Kim Tschang-Yeul Art Museum.</li>
+          </ul>
+        </div>
+
+        <div class="modal-cta">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Jeju%20Onggi%20Masterclass." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            WhatsApp inquiry
+          </a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20Jeju%20Onggi%20Masterclass">Email inquiry</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= MODAL: FARM-TO-TABLE ================= -->
+<div class="modal" id="tour-farm" role="dialog" aria-modal="true" aria-labelledby="tour-farm-title" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-shell">
+    <button class="modal-close" type="button" data-close aria-label="Close details">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="modal-panel">
+      <img class="modal-hero" src="assets/tour-farm-1.webp" alt="A local Jeju mother holding freshly picked flowers in her garden" width="1200" height="900" data-gallery-main>
+      <div class="modal-thumbs" role="group" aria-label="Tour photo gallery">
+        <button class="thumb is-active" type="button" data-src="assets/tour-farm-1.webp" data-alt="A local Jeju mother holding freshly picked flowers in her garden"><img src="assets/tour-farm-1.webp" alt="Jeju mother with flowers" width="1200" height="900"></button>
+        <button class="thumb" type="button" data-src="assets/tour-farm-2.webp" data-alt="Fresh seasonal vegetables and herbs from the garden"><img src="assets/tour-farm-2.webp" alt="Fresh vegetables from the garden" width="1200" height="900"></button>
+        <button class="thumb" type="button" data-src="assets/tour-farm-3.webp" data-alt="A flower-topped dish prepared together"><img src="assets/tour-farm-3.webp" alt="Flower-topped dish" width="900" height="1200"></button>
+        <button class="thumb" type="button" data-src="assets/tour-farm-4.webp" data-alt="Herbal drinks in glass bottles in the garden"><img src="assets/tour-farm-4.webp" alt="Herbal drinks in the garden" width="900" height="1200"></button>
+        <button class="thumb" type="button" data-src="assets/tour-farm-5.webp" data-alt="Colorful marigolds picked from the garden"><img src="assets/tour-farm-5.webp" alt="Marigolds from the garden" width="1000" height="750"></button>
+        <button class="thumb" type="button" data-src="assets/tour-farm-6.webp" data-alt="A flower garden in full bloom"><img src="assets/tour-farm-6.webp" alt="Flower garden in bloom" width="1000" height="750"></button>
+        <button class="thumb" type="button" data-src="assets/tour-farm-7.webp" data-alt="Flower gimbap made together at lunch"><img src="assets/tour-farm-7.webp" alt="Flower gimbap" width="900" height="1200"></button>
+        <button class="thumb" type="button" data-src="assets/tour-farm-8.webp" data-alt="A leafy path through the Gotjawal forest"><img src="assets/tour-farm-8.webp" alt="Gotjawal forest path" width="750" height="1000"></button>
+      </div>
+      <div class="modal-body">
+        <p class="eyebrow">Exclusive Tour · Jeju Island</p>
+        <h3 id="tour-farm-title">Jeju Farm-to-Table: Cook with a Jeju Mom</h3>
+        <p class="modal-lead">Spend a relaxed day in Jeju with a local Jeju mother, away from the usual busy tourist routes—a gentle village walk, a flower-garden welcome drink, seasonal herbs, hands-on cooking, and Manjanggul Lava Tube.</p>
+        <ul class="modal-facts">
+          <li><span>Duration</span><strong>8 hrs</strong></li>
+          <li><span>Difficulty</span><strong>Easy</strong></li>
+          <li><span>Group size</span><strong>2–5 guests</strong></li>
+          <li><span>Age range</span><strong>2–100 years</strong></li>
+        </ul>
+        <div class="modal-price"><span class="amount">From USD 430</span><span class="unit">/ group</span></div>
+        <p class="modal-price-note">Minimum 2 guests · USD 40 per extra person (max 5)</p>
+
+        <h4>Overview</h4>
+        <p>Begin with a gentle walk through a quiet mountain village in Jeju’s mid-mountain area. At the Nak Seon-dong 4·3 site, you’ll hear stories about the local history and culture, including a part of Jeju’s past that isn’t always seen by visitors. Then visit the garden of a Jeju mother who loves flowers—enjoy a welcome drink among the flowers and take time to relax, enjoy the surrounding nature, and get a little closer to the slower side of Jeju life.</p>
+        <p>Using herbs freshly picked from the garden, you’ll make your own smudge stick as a fun, relaxing hands-on experience—enjoy the natural aromas, share a few laughs, and create something to take home. For lunch, we’ll use fresh vegetables and ingredients from the organic garden to make flower gimbap together, and you’ll hear stories about Jeju food, local ingredients, and everyday life on the island. Drinks or a little alcohol can also be enjoyed to add to the relaxed atmosphere.</p>
+        <p>There’s nothing particularly fancy about this day—and that’s exactly the point. It’s about slowing down, enjoying nature, sharing food and stories, and experiencing a more personal side of Jeju. Afterwards, we’ll visit Manjanggul Lava Tube, one of Jeju’s best-known natural attractions, before returning to your hotel.</p>
+
+        <h4>Itinerary</h4>
+        <ol class="timeline">
+          <li><span class="t">09:00</span><span class="h">Tour Start &amp; Pick-up</span><p>Departure from your accommodation (Jeju City or Seogwipo), the cruise ship port, or the airport.</p></li>
+          <li><span class="t">10:00</span><span class="h">Nature Walk</span><p>A hidden historical landmark that offers insight into Jeju’s unique heritage. If you’d like, join a leisurely 30-minute walk through the nearby Gotjawal Forest, one of Jeju’s rare volcanic forest ecosystems found nowhere else in the world.</p></li>
+          <li><span class="t">11:00</span><span class="h">Garden Visit</span><p>Head to the garden to harvest fresh seasonal vegetables and herbs.</p></li>
+          <li><span class="t">12:00</span><span class="h">Cook and Eat</span><p>Using ingredients picked just moments before cooking, you’ll prepare authentic Jeju-style dishes together while learning about local farming traditions, regional ingredients, and everyday island life.</p></li>
+          <li><span class="t">14:00</span><span class="h">Manjanggul Cave</span><p>Discover Jeju’s hidden treasure—an enchanting journey into a mysterious lava cave.</p></li>
+          <li><span class="t">17:00</span><span class="h">Tour Concludes &amp; Drop-off</span><p>Transfer back to your accommodation, the cruise ship port, or the airport.</p></li>
+        </ol>
+
+        <div class="two-col" style="margin-top:8px">
+          <div>
+            <h4>What’s included</h4>
+            <ul class="tick-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Welcome drink served in the flower garden</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Optional guided walk through the nearby Gotjawal Forest (approx. 30 minutes)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Harvesting of fresh seasonal vegetables and herbs</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Hands-on Jeju farm-to-table cooking experience</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Freshly prepared homemade meal and local beverages</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>English-speaking local host</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>All cooking ingredients and equipment, apron and cooking supplies</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free parking at the meeting point</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Not included</h4>
+            <ul class="cross-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Personal travel insurance</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Additional food or beverages not specified in the tour description</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Personal expenses and souvenirs</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Gratuities (optional)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <h4>Good to know</h4>
+          <ul>
+            <li>Please contact us on WhatsApp before booking — minimum 2 guests, USD 40 per extra person (max 5).</li>
+            <li>Wear comfortable clothes and walking shoes. Sunscreen, a hat, and a light jacket are recommended depending on the weather. An apron and cooking equipment will be provided.</li>
+            <li>The menu changes seasonally based on fresh ingredients from the garden.</li>
+          </ul>
+        </div>
+
+        <div class="modal-cta">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821037205141&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Jeju%20Farm-to-Table%20tour%20with%20a%20Jeju%20Mom." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            WhatsApp inquiry
+          </a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20Jeju%20Farm-to-Table%20tour">Email inquiry</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= MODAL: PRIVATE SHORE EXCURSION: JEJU EAST COAST WONDERS ================= -->
+<div class="modal" id="tour-shore" role="dialog" aria-modal="true" aria-labelledby="tour-shore-title" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-shell">
+    <button class="modal-close" type="button" data-close aria-label="Close details">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="modal-panel">
+      <img class="modal-hero" src="assets/tour-shore-1.webp" alt="Inside Manjanggul Lava Tube, a lit walkway leads beneath towering volcanic rock walls" width="1200" height="800" data-gallery-main>
+      <div class="modal-thumbs" role="group" aria-label="Tour photo gallery">
+        <button class="thumb is-active" type="button" data-src="assets/tour-shore-1.webp" data-alt="Inside Manjanggul Lava Tube, a lit walkway leads beneath towering volcanic rock walls" aria-pressed="true"><img src="assets/tour-shore-1.webp" alt="Inside Manjanggul Lava Tube, a lit walkway leads beneath towering volcanic rock walls" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-2.webp" data-alt="Seongsan Ilchulbong tuff cone rising behind a yellow trolley on a coastal rail track" aria-pressed="false"><img src="assets/tour-shore-2.webp" alt="Seongsan Ilchulbong tuff cone rising behind a yellow trolley on a coastal rail track" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-3.webp" data-alt="The Haenyeo Museum entrance sign on Jeju’s east coast" aria-pressed="false"><img src="assets/tour-shore-3.webp" alt="The Haenyeo Museum entrance sign on Jeju’s east coast" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-4.webp" data-alt="A group of guests smiling among rows of a green tea field in Jeju" aria-pressed="false"><img src="assets/tour-shore-4.webp" alt="A group of guests smiling among rows of a green tea field in Jeju" width="1125" height="1500"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-5.webp" data-alt="Turquoise shallow water and white sand at a Jeju beach seen from above" aria-pressed="false"><img src="assets/tour-shore-5.webp" alt="Turquoise shallow water and white sand at a Jeju beach seen from above" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-6.webp" data-alt="The curved concrete building of the Jeju 4.3 Peace Park under a cloudy sky" aria-pressed="false"><img src="assets/tour-shore-6.webp" alt="The curved concrete building of the Jeju 4.3 Peace Park under a cloudy sky" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-7.webp" data-alt="Two guests standing inside an illuminated lava cave" aria-pressed="false"><img src="assets/tour-shore-7.webp" alt="Two guests standing inside an illuminated lava cave" width="1200" height="627"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-8.webp" data-alt="People wading in the clear turquoise shallows of a Jeju beach" aria-pressed="false"><img src="assets/tour-shore-8.webp" alt="People wading in the clear turquoise shallows of a Jeju beach" width="1200" height="1200"></button>
+      </div>
+      <div class="modal-body">
+        <p class="eyebrow">Private Signature Tour · Jeju East Coast</p>
+        <h3 id="tour-shore-title">Private Shore Excursion: Jeju East Coast Wonders</h3>
+        <p class="modal-lead">Haenyeo, caves and crystal waters — join your local English-speaking guide for a private 8-hour tour designed to showcase the soul of Jeju before your cruise departs.</p>
+        <ul class="modal-facts"><li><span>Duration</span><strong>8 hrs</strong></li><li><span>Difficulty</span><strong>Medium</strong></li><li><span>Group size</span><strong>1–7 guests</strong></li><li><span>Age range</span><strong>Ages 0–100</strong></li></ul>
+        <div class="modal-price"><span class="amount">From USD 350</span><span class="unit">/ group</span></div>
+        <p class="modal-price-note">Private tour for up to 7 guests · starts and ends at the cruise pier</p>
+
+        <h4>Overview</h4>
+        <p>Designed around your cruise schedule, this private tour takes in three of Jeju’s east-coast highlights in one day. Begin at the Haenyeo Museum, where you’ll dive into the 100-year story of Jeju’s “mermaids” — the UNESCO-recognized female divers — and the marine culture that defines the island’s spirit.</p>
+        <p>Next, travel deep into the Earth at Manjanggul Cave, a UNESCO World Heritage lava tunnel where massive stone pillars and volcanic structures have been sculpted by flowing lava over thousands of years.</p>
+        <p>Finish at Hamdeok Beach, famous for its emerald-green waters and white sand — the perfect spot for a relaxing stroll or a coffee by the sea before returning to your ship. This is a fast-paced itinerary, timed so you see all three key locations and get back to port with plenty of time for embarkation.</p>
+
+        <h4>Itinerary</h4>
+        <ol class="timeline">
+          <li><span class="t">09:00</span><span class="h">On-site Meeting at the Pier / Wharf</span><p>Meet your guide right at the cruise pier or wharf.</p></li>
+          <li><span class="t">10:00</span><span class="h">Haenyeo Museum</span><p>The Haenyeo Museum is dedicated to Jeju’s female divers, famous for harvesting seafood without any breathing equipment.</p>
+            <span class="sub"><b>Eco-friendly diving</b> — they dive manually without oxygen tanks, preserving the marine environment.</span>
+            <span class="sub"><b>UNESCO heritage</b> — haenyeo culture was inscribed as UNESCO Intangible Cultural Heritage in 2016.</span>
+            <span class="sub"><b>Strong spirit</b> — the tough lives and strong community spirit of Jeju women.</span>
+            <span class="sub">Inside, three main exhibition halls display a traditional haenyeo house, daily meals, diving suits and tools.</span></li>
+          <li><span class="t">12:00</span><span class="h">Manjanggul Cave</span><p>A UNESCO World Heritage site and one of the finest lava tunnels in the world — a mysterious, cool journey into the heart of Jeju’s volcanic origins.</p>
+            <span class="sub"><b>World-class scale</b> — stretching over 7.4 km, with majestic lava formations and the world’s largest lava column (7.6 m).</span>
+            <span class="sub"><b>Volcanic art</b> — marvel at the lava shelves and the unique stone turtle formation, sculpted naturally by flowing lava thousands of years ago.</span>
+            <span class="sub"><b>The experience</b> — walk through the cathedral-like cave, where the temperature stays a refreshing 11–15 °C all year round.</span>
+            <span class="sub"><b>Tip</b> — the floor can be uneven and wet, so comfortable walking shoes are highly recommended.</span></li>
+          <li><span class="t">14:00</span><span class="h">Hamdeok Beach</span><p>Known as the “Jeju Maldives,” Hamdeok Beach is famous for its crystal-clear turquoise waters and shallow white sands.</p>
+            <span class="sub"><b>Scenic views</b> — the stunning contrast between the emerald sea and dark volcanic rocks.</span>
+            <span class="sub"><b>Seoubong Peak</b> — a gentle hill right beside the beach with a panoramic view of the whole coastline.</span>
+            <span class="sub"><b>Café culture</b> — home to some of Jeju’s most iconic seaside cafés, where you can relax with a view.</span>
+            <span class="sub">It’s the best place to feel the fresh sea breeze and capture the “perfect blue” of Jeju before heading back to your ship.</span></li>
+          <li><span class="t">17:00</span><span class="h">Return to the Pier</span><p>Return to the cruise pier with plenty of time before your ship’s departure.</p></li>
+        </ol>
+
+        <div class="two-col" style="margin-top:8px">
+          <div>
+            <h4>What’s included</h4>
+            <ul class="tick-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Professional, English-speaking guide — an experienced local guide providing geological, historical and cultural insights throughout the day</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Transportation — comfortable, air-conditioned vehicle for the entire itinerary (including fuel and parking fees)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Admission fees</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Not included</h4>
+            <ul class="cross-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Lunch and drinks</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Gratuities / tips (at your discretion)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Personal expenses (souvenirs, extra snacks, drinks, shopping)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Travel insurance — guests are strongly advised to arrange their own comprehensive cover before the trip</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <h4>Good to know</h4>
+          <ul>
+            <li>This tour starts and ends at the cruise pier or wharf — tell us your ship’s arrival and departure times on WhatsApp when you enquire.</li>
+            <li>The cave floor can be uneven and wet; comfortable walking shoes are recommended.</li>
+            <li>In case of heavy rain, the tour may be canceled or rescheduled for your safety.</li>
+          </ul>
+        </div>
+
+        <div class="modal-cta">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Private%20Shore%20Excursion%20%28Jeju%20East%20Coast%20Wonders%29%20tour." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            WhatsApp inquiry
+          </a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20Private%20Shore%20Excursion%20%28Jeju%20East%20Coast%20Wonders%29">Email inquiry</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= MODAL: JEJU ECO TOUR: OREUM & GOTJAWAL FOREST ================= -->
+<div class="modal" id="tour-eco" role="dialog" aria-modal="true" aria-labelledby="tour-eco-title" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-shell">
+    <button class="modal-close" type="button" data-close aria-label="Close details">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="modal-panel">
+      <img class="modal-hero" src="assets/tour-eco-1.webp" alt="A mossy trail winding through the Gotjawal forest on Jeju’s lava terrain" width="1200" height="800" data-gallery-main>
+      <div class="modal-thumbs" role="group" aria-label="Tour photo gallery">
+        <button class="thumb is-active" type="button" data-src="assets/tour-eco-1.webp" data-alt="A mossy trail winding through the Gotjawal forest on Jeju’s lava terrain" aria-pressed="true"><img src="assets/tour-eco-1.webp" alt="A mossy trail winding through the Gotjawal forest on Jeju’s lava terrain" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-eco-2.webp" data-alt="Silver grass swaying on an oreum slope with distant volcanic cones under a bright sky" aria-pressed="false"><img src="assets/tour-eco-2.webp" alt="Silver grass swaying on an oreum slope with distant volcanic cones under a bright sky" width="1200" height="900"></button>
+        <button class="thumb" type="button" data-src="assets/tour-eco-3.webp" data-alt="Blue-lit lava formations inside a volcanic lava tube" aria-pressed="false"><img src="assets/tour-eco-3.webp" alt="Blue-lit lava formations inside a volcanic lava tube" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-eco-4.webp" data-alt="Tree roots spreading over moss-covered lava rock in the Gotjawal forest" aria-pressed="false"><img src="assets/tour-eco-4.webp" alt="Tree roots spreading over moss-covered lava rock in the Gotjawal forest" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-eco-5.webp" data-alt="A path through tall silver grass under a blue sky with clouds" aria-pressed="false"><img src="assets/tour-eco-5.webp" alt="A path through tall silver grass under a blue sky with clouds" width="1200" height="1200"></button>
+        <button class="thumb" type="button" data-src="assets/tour-eco-6.webp" data-alt="A shaded forest path among ferns and old trees in the Gotjawal" aria-pressed="false"><img src="assets/tour-eco-6.webp" alt="A shaded forest path among ferns and old trees in the Gotjawal" width="1071" height="1428"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-2.webp" data-alt="Seongsan Ilchulbong tuff cone rising behind a yellow trolley on a coastal rail track" aria-pressed="false"><img src="assets/tour-shore-2.webp" alt="Seongsan Ilchulbong tuff cone rising behind a yellow trolley on a coastal rail track" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-8.webp" data-alt="People wading in the clear turquoise shallows of a Jeju beach" aria-pressed="false"><img src="assets/tour-shore-8.webp" alt="People wading in the clear turquoise shallows of a Jeju beach" width="1200" height="1200"></button>
+      </div>
+      <div class="modal-body">
+        <p class="eyebrow">Private Signature Tour · Jeju’s Natural Heritage</p>
+        <h3 id="tour-eco-title">Jeju Eco Tour: Oreum &amp; Gotjawal Forest</h3>
+        <p class="modal-lead">A premium, educational journey through Jeju’s World Natural Heritage sites — led by a certified UNESCO Natural Heritage Interpreter.</p>
+        <ul class="modal-facts"><li><span>Duration</span><strong>8 hrs</strong></li><li><span>Difficulty</span><strong>Medium</strong></li><li><span>Group size</span><strong>1–7 guests</strong></li><li><span>Age range</span><strong>Ages 0–100</strong></li></ul>
+        <div class="modal-price"><span class="amount">From USD 350</span><span class="unit">/ group</span></div>
+        <p class="modal-price-note">Private group · up to 7 guests · lunch and drinks not included</p>
+
+        <h4>Overview</h4>
+        <p><strong>Expert knowledge.</strong> The certified interpreter provides in-depth scientific and historical understanding of key sites like Hallasan and the lava tubes, revealing their global significance.</p>
+        <p><strong>Unique insight.</strong> Gain access to the geological and ecological secrets that regular tourists often miss, turning a view into a full appreciation.</p>
+        <p><strong>Responsible travel.</strong> The tour emphasizes conservation and low-impact practices, so your visit supports the preservation of Jeju’s pristine nature.</p>
+        <p><strong>The benefit.</strong> Simple sightseeing becomes a meaningful, educational journey through Jeju’s most valuable natural treasures.</p>
+
+        <h4>Itinerary</h4>
+        <ol class="timeline">
+          <li><span class="t">09:00</span><span class="h">Guest Pick-up</span><p>We’ll pick you up from your accommodation in Jeju City or Seogwipo.</p></li>
+          <li><span class="t">10:00</span><span class="h">Yongnuni Oreum (Volcanic Cone)</span><p>Yongnuni Oreum is one of the most famous oreums (parasitic cones) on Jeju Island. Its name, meaning “Dragon’s Eye,” comes from the shape of its crater. It’s a low hill anyone can climb easily, with colors that change through the seasons — lush green grass and silvery eulalia. From the summit, a 360-degree panorama takes in Hallasan and Seongsan Ilchulbong.</p>
+            <span class="sub"><b>Oreum walk</b> — a light walk suitable for all ages.</span></li>
+          <li><span class="t">12:00</span><span class="h">Lunch</span><p>A traditional Jeju home-style meal (baekban): grilled fish, braised pork ribs, rice and a spread of side dishes. Vegetarian meals can be prepared on request. (Lunch and drinks are not included in the tour price.)</p></li>
+          <li><span class="t">14:00</span><span class="h">Gyorae Gotjawal Forest</span><p>Gyorae Gotjawal is a unique forest formed on rugged lava terrain, often called the “lungs of Jeju.” Unlike typical forests, it grows on volcanic rocks, creating a dense, jungle-like environment that stays green all year round.</p>
+            <span class="sub"><b>A unique ecosystem</b> — rare plants and trees with exposed buttress roots cling to the rocks, creating a mysterious, ancient atmosphere.</span>
+            <span class="sub"><b>Cultural heritage</b> — the forest preserves traces of Jeju’s past, such as old charcoal kilns and traditional stone walls (jatseong) used for livestock.</span>
+            <span class="sub"><b>Healing experience</b> — the well-maintained trails are accessible for all ages; allow 1.5 to 2 hours to breathe in the pure forest air.</span></li>
+          <li><span class="t">16:00</span><span class="h">Hamdeok Beach (Foot Spa or Café)</span><p>Hamdeok Beach is widely considered one of the most stunning beaches in Korea, famous for its crystal-clear emerald waters and contrasting black volcanic rocks.</p>
+            <span class="sub"><b>Scenic beauty</b> — white sand, turquoise ocean and the green hill of Seoubong create a postcard-perfect landscape.</span>
+            <span class="sub"><b>Coastal walk</b> — cross the beautiful arched bridge and follow the palm-lined path along the ocean.</span>
+            <span class="sub"><b>Free time</b> — enjoy a seaside café with a panoramic ocean view, then take a scenic walk along the Seoubong trail for the best photos of Jeju’s coastline.</span></li>
+          <li><span class="t">18:00</span><span class="h">Tour Concludes &amp; Drop-off</span><p>Transfer back to your accommodation or the airport.</p></li>
+        </ol>
+
+        <div class="two-col" style="margin-top:8px">
+          <div>
+            <h4>What’s included</h4>
+            <ul class="tick-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Professional, English-speaking guide — an experienced local guide providing geological, historical and cultural insights throughout the day</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Transportation — comfortable, air-conditioned vehicle for the entire itinerary (including fuel and parking fees)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Admission fees</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Not included</h4>
+            <ul class="cross-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Lunch and drinks</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Gratuities / tips (at your discretion)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Personal expenses (souvenirs, extra snacks, drinks, shopping)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Travel insurance — guests are strongly advised to arrange their own comprehensive cover before the trip</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <h4>Good to know</h4>
+          <ul>
+            <li>Wear comfortable hiking attire and walking shoes or sneakers.</li>
+            <li>Please let us know any dietary requirements (such as vegetarian) when booking.</li>
+            <li>In case of heavy rain, the tour may be canceled or rescheduled for your safety.</li>
+          </ul>
+        </div>
+
+        <div class="modal-cta">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Jeju%20Eco%20Tour%20%28Oreum%20%26%20Gotjawal%20Forest%29." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            WhatsApp inquiry
+          </a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20Jeju%20Eco%20Tour%20%E2%80%94%20Oreum%20%26%20Gotjawal%20Forest">Email inquiry</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= MODAL: COLORS OF JEJU: REDS, GREENS, AND GOLD ================= -->
+<div class="modal" id="tour-colors" role="dialog" aria-modal="true" aria-labelledby="tour-colors-title" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-shell">
+    <button class="modal-close" type="button" data-close aria-label="Close details">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="modal-panel">
+      <img class="modal-hero" src="assets/tour-colors-1.webp" alt="Three-panel collage of a Jeju sunset over the sea, a black stone wall beside yellow flowers, and a thatched-roof village lane" width="1024" height="1024" data-gallery-main>
+      <div class="modal-thumbs" role="group" aria-label="Tour photo gallery">
+        <button class="thumb is-active" type="button" data-src="assets/tour-colors-1.webp" data-alt="Three-panel collage of a Jeju sunset over the sea, a black stone wall beside yellow flowers, and a thatched-roof village lane" aria-pressed="true"><img src="assets/tour-colors-1.webp" alt="Three-panel collage of a Jeju sunset over the sea, a black stone wall beside yellow flowers, and a thatched-roof village lane" width="1024" height="1024"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-8.webp" data-alt="People wading in the clear turquoise shallows of a Jeju beach" aria-pressed="false"><img src="assets/tour-shore-8.webp" alt="People wading in the clear turquoise shallows of a Jeju beach" width="1200" height="1200"></button>
+        <button class="thumb" type="button" data-src="assets/tour-eco-5.webp" data-alt="A path through tall silver grass under a blue sky with clouds" aria-pressed="false"><img src="assets/tour-eco-5.webp" alt="A path through tall silver grass under a blue sky with clouds" width="1200" height="1200"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-2.webp" data-alt="Seongsan Ilchulbong tuff cone rising behind a yellow trolley on a coastal rail track" aria-pressed="false"><img src="assets/tour-shore-2.webp" alt="Seongsan Ilchulbong tuff cone rising behind a yellow trolley on a coastal rail track" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-colors-2.webp" data-alt="Snow-covered trees on a winter morning on Hallasan" aria-pressed="false"><img src="assets/tour-colors-2.webp" alt="Snow-covered trees on a winter morning on Hallasan" width="1200" height="1200"></button>
+        <button class="thumb" type="button" data-src="assets/tour-colors-3.webp" data-alt="A panoramic view of turquoise sea, dark volcanic rocks and a small island offshore" aria-pressed="false"><img src="assets/tour-colors-3.webp" alt="A panoramic view of turquoise sea, dark volcanic rocks and a small island offshore" width="1200" height="900"></button>
+        <button class="thumb" type="button" data-src="assets/tour-colors-4.webp" data-alt="A visitor picking ripe tangerines straight from the tree in a Jeju orchard" aria-pressed="false"><img src="assets/tour-colors-4.webp" alt="A visitor picking ripe tangerines straight from the tree in a Jeju orchard" width="1125" height="1500"></button>
+        <button class="thumb" type="button" data-src="assets/tour-colors-5.webp" data-alt="Three guests standing on a snowy mountain trail among winter trees" aria-pressed="false"><img src="assets/tour-colors-5.webp" alt="Three guests standing on a snowy mountain trail among winter trees" width="1125" height="1500"></button>
+        <button class="thumb" type="button" data-src="assets/tour-colors-6.webp" data-alt="Guests smiling around a table of local dishes at a Jeju restaurant" aria-pressed="false"><img src="assets/tour-colors-6.webp" alt="Guests smiling around a table of local dishes at a Jeju restaurant" width="1125" height="1500"></button>
+        <button class="thumb" type="button" data-src="assets/tour-colors-7.webp" data-alt="A couple standing in silver grass at sunset on an oreum" aria-pressed="false"><img src="assets/tour-colors-7.webp" alt="A couple standing in silver grass at sunset on an oreum" width="1125" height="1500"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-4.webp" data-alt="A group of guests smiling among rows of a green tea field in Jeju" aria-pressed="false"><img src="assets/tour-shore-4.webp" alt="A group of guests smiling among rows of a green tea field in Jeju" width="1125" height="1500"></button>
+      </div>
+      <div class="modal-body">
+        <p class="eyebrow">Private Signature Tour · Winter Season</p>
+        <h3 id="tour-colors-title">Colors of Jeju: Reds, Greens, and Gold</h3>
+        <p class="modal-lead">Capture the authentic palette of Jeju Island in one perfect day — a curated blend of nature, activity and flavor, balancing outdoor exploration, cultural immersion and local gastronomy.</p>
+        <ul class="modal-facts"><li><span>Duration</span><strong>8 hrs</strong></li><li><span>Difficulty</span><strong>Easy</strong></li><li><span>Group size</span><strong>1–7 guests</strong></li><li><span>Age range</span><strong>Ages 0–100</strong></li></ul>
+        <div class="modal-price"><span class="amount">From USD 350</span><span class="unit">/ group</span></div>
+        <p class="modal-price-note">Private group · up to 7 guests · winter seasonal tour (2025–26)</p>
+
+        <h4>Overview</h4>
+        <p>Witness the island’s famous winter scenes: the bold reds of Camellia Hill blossoms and the endless greens of the O’sulloc tea fields contrast beautifully with the white, snow-dusted landscape of Hallasan Mountain.</p>
+        <p><strong>Active exploration.</strong> Harvest your own fruit at a local tangerine-picking farm, then enjoy a rewarding, gentle trek up Eoseungsaengak Peak (about 1 hour round trip) to capture panoramic views of Jeju City and the surrounding peaks.</p>
+        <p><strong>Culinary delight.</strong> Savor a dedicated seasonal seafood lunch featuring the freshest catch that highlights the distinct flavors of Jeju.</p>
+        <p><strong>Cultural relaxation.</strong> Conclude by unwinding with a tranquil traditional tea ceremony — a peaceful moment to appreciate Korean tea culture and warm up before returning.</p>
+        <p>This tour is ideal for travelers who want to actively explore Jeju’s natural beauty and immerse themselves in its unique seasonal culture, all within a single unforgettable day.</p>
+
+        <h4>Itinerary</h4>
+        <ol class="timeline">
+          <li><span class="t">09:00</span><span class="h">Tour Start &amp; Pick-up</span><p>Departure from your accommodation (Jeju City or Seogwipo) or the airport.</p></li>
+          <li><span class="t">09:30</span><span class="h">Tangerine Picking Experience</span><p>A hands-on harvest of fresh Jeju mandarins on a local farm. Experience local farm culture — and you may keep a small quantity of the tangerines you pick (usually about 1 kg).</p></li>
+          <li><span class="t">11:00</span><span class="h">Eoseungsaengak Trail</span><p>An easy and short trail (about 1 hour round trip) within Hallasan National Park. It offers stunning winter views and a panoramic sight of Jeju City.</p>
+            <span class="sub"><b>Easy to moderate</b> — the path can be steep and slippery in snow or ice, so non-slip footwear is recommended.</span></li>
+          <li><span class="t">13:00</span><span class="h">Lunch (Seasonal Seafood)</span><p>A hearty meal featuring fresh seasonal seafood — for example winter yellowtail (bangeo) sashimi or soup. The seasonal catch varies (it could be yellowtail, shrimp, or haemul-tang, a spicy seafood hot pot). Seafood allergies can be arranged with an alternative such as Jeju black pork stew or vegetarian Korean cuisine when you tell us at least 48 hours in advance.</p></li>
+          <li><span class="t">14:30</span><span class="h">Camellia Hill</span><p>Visit the largest cluster of camellia blossoms, the symbol of Jeju winter. Enjoy the beautiful flower tunnels and garden paths.</p></li>
+          <li><span class="t">16:00</span><span class="h">Traditional Tea Ceremony</span><p>A cozy traditional tea house where you’ll warm up with Jeju-specific teas (such as tangerine peel tea) and appreciate Korean tea culture.</p></li>
+          <li><span class="t">18:00</span><span class="h">Tour Concludes &amp; Drop-off</span><p>Transfer back to your accommodation or the airport.</p></li>
+        </ol>
+
+        <div class="two-col" style="margin-top:8px">
+          <div>
+            <h4>What’s included</h4>
+            <ul class="tick-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Professional, English-speaking guide — an experienced local guide providing geological, historical and cultural insights throughout the day</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Transportation — comfortable, air-conditioned vehicle for the entire itinerary (including fuel and parking fees)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Admission fees</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Not included</h4>
+            <ul class="cross-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Lunch and drinks</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Gratuities / tips (at your discretion)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Personal expenses (souvenirs, extra snacks, drinks, shopping)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Travel insurance — guests are strongly advised to arrange their own comprehensive cover before the trip</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <h4>Good to know</h4>
+          <ul>
+            <li>This is a winter seasonal tour (2025–26) — dress in warm layers: thermal underwear, a waterproof or windproof jacket, hat, gloves and a scarf. Jeju can be windy and cold, especially on the coast and the mountain.</li>
+            <li>If heavy snow or icy conditions close the Eoseungsaengak trail, we’ll substitute a cultural or indoor attraction (such as the Bonte Museum) or another safely accessible oreum.</li>
+            <li>Please tell us about any seafood allergies at least 48 hours in advance.</li>
+          </ul>
+        </div>
+
+        <div class="modal-cta">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20the%20Colors%20of%20Jeju%3A%20Reds%2C%20Greens%2C%20and%20Gold%20tour." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            WhatsApp inquiry
+          </a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20Colors%20of%20Jeju%20%E2%80%94%20Reds%2C%20Greens%2C%20and%20Gold">Email inquiry</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= MODAL: JEJU’S JOURNEY TO PEACE: FROM TRAGEDY TO TRANQUILITY ================= -->
+<div class="modal" id="tour-peace" role="dialog" aria-modal="true" aria-labelledby="tour-peace-title" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-shell">
+    <button class="modal-close" type="button" data-close aria-label="Close details">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="modal-panel">
+      <img class="modal-hero" src="assets/tour-shore-6.webp" alt="The curved concrete building of the Jeju 4.3 Peace Park under a cloudy sky" width="1200" height="800" data-gallery-main>
+      <div class="modal-thumbs" role="group" aria-label="Tour photo gallery">
+        <button class="thumb is-active" type="button" data-src="assets/tour-shore-6.webp" data-alt="The curved concrete building of the Jeju 4.3 Peace Park under a cloudy sky" aria-pressed="true"><img src="assets/tour-shore-6.webp" alt="The curved concrete building of the Jeju 4.3 Peace Park under a cloudy sky" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-peace-1.webp" data-alt="A local guide in a dark suit greeting guests beside a tour van" aria-pressed="false"><img src="assets/tour-peace-1.webp" alt="A local guide in a dark suit greeting guests beside a tour van" width="1408" height="768"></button>
+        <button class="thumb" type="button" data-src="assets/tour-colors-4.webp" data-alt="A visitor picking ripe tangerines straight from the tree in a Jeju orchard" aria-pressed="false"><img src="assets/tour-colors-4.webp" alt="A visitor picking ripe tangerines straight from the tree in a Jeju orchard" width="1125" height="1500"></button>
+        <button class="thumb" type="button" data-src="assets/tour-colors-6.webp" data-alt="Guests smiling around a table of local dishes at a Jeju restaurant" aria-pressed="false"><img src="assets/tour-colors-6.webp" alt="Guests smiling around a table of local dishes at a Jeju restaurant" width="1125" height="1500"></button>
+        <button class="thumb" type="button" data-src="assets/tour-peace-2.webp" data-alt="A stone memorial sculpture casting the shadow of a figure on a museum wall" aria-pressed="false"><img src="assets/tour-peace-2.webp" alt="A stone memorial sculpture casting the shadow of a figure on a museum wall" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-peace-3.webp" data-alt="Dol hareubang stone statues against a blue evening sky" aria-pressed="false"><img src="assets/tour-peace-3.webp" alt="Dol hareubang stone statues against a blue evening sky" width="1071" height="1428"></button>
+      </div>
+      <div class="modal-body">
+        <p class="eyebrow">Private Signature Tour · Jeju’s Living History</p>
+        <h3 id="tour-peace-title">Jeju’s Journey to Peace: From Tragedy to Tranquility</h3>
+        <p class="modal-lead">Go beyond the volcanic peaks and beaches to explore the profound human story of Jeju Island — a respectful, insightful journey through its complex past and resilient spirit.</p>
+        <ul class="modal-facts"><li><span>Duration</span><strong>8 hrs</strong></li><li><span>Difficulty</span><strong>Easy</strong></li><li><span>Group size</span><strong>1–7 guests</strong></li><li><span>Age range</span><strong>Ages 0–100</strong></li></ul>
+        <div class="modal-price"><span class="amount">From USD 350</span><span class="unit">/ group</span></div>
+        <p class="modal-price-note">Private group · up to 7 guests · lunch and drinks not included</p>
+
+        <h4>Overview</h4>
+        <p>This special day tour connects the ancient roots of Jeju’s governance with the tragic events of the modern era and the resilient spirit of its people. It is an essential tour for travelers seeking to understand the true identity and legacy of Jeju.</p>
+        <p><strong>A unique focus.</strong> This itinerary offers a rare insight into Jeju’s historical and political narrative, contrasting sharply with typical natural sightseeing tours.</p>
+        <p><strong>Expert storytelling.</strong> The history covered, especially the 4.3 Incident, is complex. Your experienced, professional English-speaking guide provides the necessary context and conveys the stories with respect and sensitivity.</p>
+        <p><strong>Connect past to present.</strong> Walk the grounds where governors ruled centuries ago, then hear the stories of ordinary villagers — a comprehensive picture of the island’s societal evolution.</p>
+        <p>Please note: the morning at the 4.3 Peace Park is solemn and thought-provoking — visitors should be prepared for a reflective and serious experience.</p>
+
+        <h4>Itinerary</h4>
+        <ol class="timeline">
+          <li><span class="t">09:00</span><span class="h">Guest Pick-up</span><p>We’ll pick you up from your accommodation in Jeju City or Seogwipo.</p></li>
+          <li><span class="t">09:30</span><span class="h">Jeju 4.3 Peace Park</span><p>Begin the day at this solemn memorial. Learn about the devastating Jeju 4.3 Incident (1947–1954) and witness the island’s collective journey toward remembrance and reconciliation — a profound and moving experience.</p></li>
+          <li><span class="t">11:30</span><span class="h">Seongeup Folk Village</span><p>Step back in time within this living museum. Wander through authentic Jeju-style homes with black lava stone walls and thatched roofs, and observe the traditional life that has endured for centuries.</p></li>
+          <li><span class="t">13:00</span><span class="h">Lunch at Dongmoon Market</span><p>Visit one of Jeju’s oldest and largest indoor markets. Experience the lively atmosphere, browse local specialties, and see where island residents shop every day. (Lunch and drinks are not included in the tour price.)</p></li>
+          <li><span class="t">14:30</span><span class="h">Marine Corps Memorial</span><p>Visit the memorial dedicated to the Marine Corps — another key historical aspect of Jeju: its role during the Korean War and its military legacy.</p></li>
+          <li><span class="t">16:00</span><span class="h">Gwan-deok-jeong Pavilion &amp; Mokgwana (Ancient Government Center)</span><p>Walk the grounds of Jeju’s ancient administrative center — the Gwan-deok-jeong pavilion and the Mokgwana government office — where island governors ruled for centuries and where the island’s past meets its present.</p></li>
+          <li><span class="t">18:00</span><span class="h">Hotel Return</span><p>Return to your accommodation in Jeju City or Seogwipo.</p></li>
+        </ol>
+
+        <div class="two-col" style="margin-top:8px">
+          <div>
+            <h4>What’s included</h4>
+            <ul class="tick-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Professional, English-speaking guide — an experienced local guide providing geological, historical and cultural insights throughout the day</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Transportation — comfortable, air-conditioned vehicle for the entire itinerary (including fuel and parking fees)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Admission fees</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Not included</h4>
+            <ul class="cross-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Lunch and drinks</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Gratuities / tips (at your discretion)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Personal expenses (souvenirs, extra snacks, drinks, shopping)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Travel insurance — guests are strongly advised to arrange their own comprehensive cover before the trip</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <h4>Good to know</h4>
+          <ul>
+            <li>This is a deep-dive history tour — we skip the popular natural sites (such as Seongsan or Manjanggul) to focus on historical depth, memory and the resilience of Jeju’s people.</li>
+            <li>The 4.3 Peace Park visit is solemn and reflective; our guides handle the topic with sensitivity and respect.</li>
+            <li>This tour operates year-round.</li>
+          </ul>
+        </div>
+
+        <div class="modal-cta">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20Jeju%27s%20Journey%20to%20Peace%3A%20From%20Tragedy%20to%20Tranquility%20tour." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            WhatsApp inquiry
+          </a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20Jeju%27s%20Journey%20to%20Peace%20tour">Email inquiry</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= MODAL: THE HERITAGE OF JEJU: VOLCANIC WONDERS & LIVING CULTURE ================= -->
+<div class="modal" id="tour-heritage" role="dialog" aria-modal="true" aria-labelledby="tour-heritage-title" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-shell">
+    <button class="modal-close" type="button" data-close aria-label="Close details">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="modal-panel">
+      <img class="modal-hero" src="assets/tour-heritage-1.webp" alt="Three guests walking the stone steps along Seongsan Ilchulbong’s crater ridge" width="1408" height="736" data-gallery-main>
+      <div class="modal-thumbs" role="group" aria-label="Tour photo gallery">
+        <button class="thumb is-active" type="button" data-src="assets/tour-heritage-1.webp" data-alt="Three guests walking the stone steps along Seongsan Ilchulbong’s crater ridge" aria-pressed="true"><img src="assets/tour-heritage-1.webp" alt="Three guests walking the stone steps along Seongsan Ilchulbong’s crater ridge" width="1408" height="736"></button>
+        <button class="thumb" type="button" data-src="assets/tour-eco-4.webp" data-alt="Tree roots spreading over moss-covered lava rock in the Gotjawal forest" aria-pressed="false"><img src="assets/tour-eco-4.webp" alt="Tree roots spreading over moss-covered lava rock in the Gotjawal forest" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-1.webp" data-alt="Inside Manjanggul Lava Tube, a lit walkway leads beneath towering volcanic rock walls" aria-pressed="false"><img src="assets/tour-shore-1.webp" alt="Inside Manjanggul Lava Tube, a lit walkway leads beneath towering volcanic rock walls" width="1200" height="800"></button>
+        <button class="thumb" type="button" data-src="assets/tour-heritage-2.webp" data-alt="The green crater and blue lake of a volcanic cone seen from the rim" aria-pressed="false"><img src="assets/tour-heritage-2.webp" alt="The green crater and blue lake of a volcanic cone seen from the rim" width="1200" height="1200"></button>
+        <button class="thumb" type="button" data-src="assets/tour-eco-6.webp" data-alt="A shaded forest path among ferns and old trees in the Gotjawal" aria-pressed="false"><img src="assets/tour-eco-6.webp" alt="A shaded forest path among ferns and old trees in the Gotjawal" width="1071" height="1428"></button>
+        <button class="thumb" type="button" data-src="assets/tour-heritage-3.webp" data-alt="Guests exploring a haenyeo diver suit exhibit inside the Haenyeo Museum" aria-pressed="false"><img src="assets/tour-heritage-3.webp" alt="Guests exploring a haenyeo diver suit exhibit inside the Haenyeo Museum" width="1408" height="736"></button>
+        <button class="thumb" type="button" data-src="assets/tour-heritage-4.webp" data-alt="A couple enjoying a meal of local dishes at a wooden restaurant table" aria-pressed="false"><img src="assets/tour-heritage-4.webp" alt="A couple enjoying a meal of local dishes at a wooden restaurant table" width="1408" height="736"></button>
+        <button class="thumb" type="button" data-src="assets/tour-heritage-5.webp" data-alt="Three guests walking among the ancient trees of Bijarim Forest" aria-pressed="false"><img src="assets/tour-heritage-5.webp" alt="Three guests walking among the ancient trees of Bijarim Forest" width="1126" height="588"></button>
+        <button class="thumb" type="button" data-src="assets/tour-shore-7.webp" data-alt="Two guests standing inside an illuminated lava cave" aria-pressed="false"><img src="assets/tour-shore-7.webp" alt="Two guests standing inside an illuminated lava cave" width="1200" height="627"></button>
+        <button class="thumb" type="button" data-src="assets/tour-heritage-6.webp" data-alt="A guide shaking hands with arriving guests beside a tour van" aria-pressed="false"><img src="assets/tour-heritage-6.webp" alt="A guide shaking hands with arriving guests beside a tour van" width="1408" height="736"></button>
+      </div>
+      <div class="modal-body">
+        <p class="eyebrow">Private Signature Tour · East Coast · UNESCO</p>
+        <h3 id="tour-heritage-title">The Heritage of Jeju: Volcanic Wonders &amp; Living Culture</h3>
+        <p class="modal-lead">Experience the best of Jeju’s east coast in one perfectly planned day — two UNESCO-recognized treasures: the volcanic landscape of Seongsan Ilchulbong and Manjanggul, and the living culture of Jeju’s haenyeo divers.</p>
+        <ul class="modal-facts"><li><span>Duration</span><strong>8 hrs</strong></li><li><span>Difficulty</span><strong>Medium</strong></li><li><span>Group size</span><strong>1–7 guests</strong></li><li><span>Age range</span><strong>Ages 0–100</strong></li></ul>
+        <div class="modal-price"><span class="amount">From USD 350</span><span class="unit">/ group</span></div>
+        <p class="modal-price-note">Private group · up to 7 guests · lunch and drinks not included</p>
+
+        <h4>Overview</h4>
+        <p>This tour is meticulously designed to showcase two of Jeju’s most significant UNESCO-recognized treasures: the majestic volcanic landscapes and the inspiring culture of the haenyeo (female divers). Prepare for a day of awe-inspiring nature, moving cultural history and refreshing forest healing.</p>
+        <p><strong>Two UNESCO sites in one day.</strong> A rare opportunity to experience both the World Natural Heritage (volcano) and the Intangible Cultural Heritage (haenyeo) back-to-back.</p>
+        <p><strong>Perfect balance.</strong> The itinerary is structured for balance — starting with an energetic hike, followed by a fascinating cultural stop, and ending with a relaxing forest walk.</p>
+        <p><strong>English-speaking guidance.</strong> Travel confidently with an experienced, professional guide who provides rich context and storytelling about Jeju’s geology and history.</p>
+        <p><strong>Hassle-free exploration.</strong> Enjoy comfortable, air-conditioned transportation and skip the stress of navigating the island’s bus routes or traffic.</p>
+
+        <h4>Itinerary</h4>
+        <ol class="timeline">
+          <li><span class="t">09:00</span><span class="h">Guest Pick-up</span><p>We’ll pick you up from your accommodation in Jeju City or Seogwipo.</p></li>
+          <li><span class="t">10:00</span><span class="h">Seongsan Ilchulbong Tuff Cone (Sunrise Peak)</span><p>Begin the day with a hike up this iconic volcanic crater, famous for its dramatic shape and breathtaking ocean views. A moderately challenging climb rewards you with an unforgettable view over the sea and the island.</p></li>
+          <li><span class="t">11:30</span><span class="h">Haenyeo Museum (Female Divers Museum)</span><p>Dive into the powerful history and unique culture of the haenyeo, the legendary “mermaids of the sea.” Learn about their sustainable diving practices, matriarchal society and incredible resilience.</p></li>
+          <li><span class="t">13:00</span><span class="h">Lunch at Local Restaurant</span><p>Enjoy a delicious, satisfying local lunch at a neighborhood restaurant. (Lunch and drinks are not included in the tour price.)</p></li>
+          <li><span class="t">14:30</span><span class="h">Bijarim Forest (Nutmeg Forest)</span><p>A gentle, healing walk through one of the island’s oldest and most mystical forests. Enjoy the therapeutic scent of phytoncides released by thousands of ancient bija (nutmeg) trees.</p></li>
+          <li><span class="t">16:00</span><span class="h">Manjanggul Lava Tube</span><p>Explore one of the world’s longest lava tubes. Marvel at preserved geological structures, including the massive 7.6-meter lava column.</p></li>
+          <li><span class="t">18:00</span><span class="h">Hotel Return</span><p>Return to your accommodation in Jeju City or Seogwipo.</p></li>
+        </ol>
+
+        <div class="two-col" style="margin-top:8px">
+          <div>
+            <h4>What’s included</h4>
+            <ul class="tick-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Professional, English-speaking guide — an experienced local guide providing geological, historical and cultural insights throughout the day</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Transportation — comfortable, air-conditioned vehicle for the entire itinerary (including fuel and parking fees)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Admission fees</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Not included</h4>
+            <ul class="cross-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Lunch and drinks</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Gratuities / tips (at your discretion)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Personal expenses (souvenirs, extra snacks, drinks, shopping)</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Travel insurance — guests are strongly advised to arrange their own comprehensive cover before the trip</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <h4>Good to know</h4>
+          <ul>
+            <li>This tour includes a moderate hike up Seongsan Ilchulbong and a somewhat slippery path inside Manjanggul Cave — wear sturdy walking shoes.</li>
+            <li>Live haenyeo diving performances are sometimes available at haenyeo restaurants or coastal villages, but they are not a guaranteed stop on this fixed-schedule tour; the Haenyeo Museum visit is always included.</li>
+            <li>Children are welcome — please note the full day includes a moderate hike and a cave walk.</li>
+          </ul>
+        </div>
+
+        <div class="modal-cta">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour!%20I%27m%20interested%20in%20The%20Heritage%20of%20Jeju%3A%20Volcanic%20Wonders%20%26%20Living%20Culture%20tour." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+            WhatsApp inquiry
+          </a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20The%20Heritage%20of%20Jeju%20%E2%80%94%20Volcanic%20Wonders%20%26%20Living%20Culture">Email inquiry</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Mobile navigation ---------- */
+  var navToggle = document.querySelector('.nav-toggle');
+  var primaryNav = document.getElementById('primary-nav');
+
+  function closeNav() {
+    if (!primaryNav.classList.contains('is-open')) return;
+    primaryNav.classList.remove('is-open');
+    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle.setAttribute('aria-label', 'Open menu');
+  }
+
+  navToggle.addEventListener('click', function () {
+    var open = primaryNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+
+  primaryNav.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', closeNav);
+  });
+
+  /* ---------- Header shadow on scroll ---------- */
+  var header = document.querySelector('.site-header');
+  function onScroll() {
+    if (window.scrollY > 8) header.classList.add('is-scrolled');
+    else header.classList.remove('is-scrolled');
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- Tour category filter ---------- */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var tourGroupsWrap = document.querySelector('.tour-groups');
+  var tourGroups = Array.prototype.slice.call(document.querySelectorAll('.tour-group'));
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var filter = btn.getAttribute('data-filter');
+      filterBtns.forEach(function (b) {
+        var active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      tourGroups.forEach(function (group) {
+        group.hidden = !(filter === 'all' || group.getAttribute('data-group') === filter);
+      });
+      if (tourGroupsWrap) tourGroupsWrap.classList.toggle('is-filtered', filter !== 'all');
+    });
+  });
+
+  /* ---------- Modals ---------- */
+  var modals = Array.prototype.slice.call(document.querySelectorAll('.modal'));
+  var lastFocus = null;
+
+  function focusables(root) {
+    return Array.prototype.slice.call(root.querySelectorAll('a[href], button:not([disabled]), summary, [tabindex]:not([tabindex="-1"])'))
+      .filter(function (el) { return el.offsetParent !== null; });
+  }
+
+  function openModal(id) {
+    var modal = document.getElementById(id);
+    if (!modal) return;
+    closeNav();
+    lastFocus = document.activeElement;
+    modal.hidden = false;
+    document.body.classList.add('no-scroll');
+    var closeBtn = modal.querySelector('.modal-close');
+    if (closeBtn) closeBtn.focus();
+    if (history.replaceState) history.replaceState(null, '', '#' + id);
+  }
+
+  function closeModal(modal) {
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove('no-scroll');
+    if (history.replaceState && location.hash.indexOf('#tour-') === 0) {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
+
+  document.querySelectorAll('[data-modal]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      openModal(btn.getAttribute('data-modal'));
+    });
+  });
+
+  modals.forEach(function (modal) {
+    modal.addEventListener('click', function (e) {
+      if (e.target.closest('[data-close]')) closeModal(modal);
+    });
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      var open = modals.filter(function (m) { return !m.hidden; })[0];
+      if (open) { closeModal(open); return; }
+      closeNav();
+      return;
+    }
+    if (e.key === 'Tab') {
+      var activeModal = modals.filter(function (m) { return !m.hidden; })[0];
+      if (!activeModal) return;
+      var list = focusables(activeModal);
+      if (!list.length) return;
+      var first = list[0], last = list[list.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  /* Gallery thumbnails inside modals */
+  document.querySelectorAll('.modal-thumbs').forEach(function (group) {
+    var modal = group.closest('.modal');
+    var main = modal.querySelector('[data-gallery-main]');
+    group.querySelectorAll('.thumb').forEach(function (thumb) {
+      thumb.addEventListener('click', function () {
+        group.querySelectorAll('.thumb').forEach(function (t) {
+          t.classList.remove('is-active');
+          t.setAttribute('aria-pressed', 'false');
+        });
+        thumb.classList.add('is-active');
+        thumb.setAttribute('aria-pressed', 'true');
+        main.src = thumb.getAttribute('data-src');
+        main.alt = thumb.getAttribute('data-alt') || '';
+      });
+    });
+  });
+
+  /* Deep link: open a modal if the URL carries a tour hash */
+  if (location.hash && /^#tour-(haenyeo|onggi|farm|shore|eco|colors|peace|heritage)$/.test(location.hash)) {
+    openModal(location.hash.slice(1));
+  }
+})();
+</script>
+</body>
+</html>
