@@ -20,7 +20,7 @@ jejuvibetour-site/
 │   ├── tour-colors-1..7.webp        # Signature · Colors of Jeju
 │   ├── tour-peace-1..3.webp         # Signature · Jeju's Journey to Peace
 │   ├── tour-heritage-1..6.webp      # Signature · The Heritage of Jeju
-│   ├── tbl-hike-1..2,4..9.webp      # Signature · Hike & Feast: Mt. Halla and Jeju local cuisine
+│   ├── tbl-hike-1..2,4..9.webp      # Signature · Mt. Halla Private Hiking
 │   ├── tbl-bite-1..5.webp           # Signature · A Bite of Jeju
 │   ├── tbl-2day-1..8.webp           # Signature · 2-Day Jeju Vibe
 │   └── tbl-3day-1..4,6.webp         # Signature · 3-Day Jeju Vibe   (파일명 접두사 `tbl-`는 기존 자산 이름 유지)
@@ -30,11 +30,11 @@ jejuvibetour-site/
 - **총 12개 투어**: `Exclusive Experiences` 3개 + `Private Signature Tours` 9개.
   투어 섹션 상단의 필터(`All Tours 12` / `Exclusive Experiences 3` / `Private Signature Tours 9`) 세 개로
   그룹을 골라 볼 수 있고, 기본(All)에서는 두 그룹이 제목과 함께 순서대로 모두 보입니다.
-- **Private Signature Tours 9개** = 기존 5개(`Private Shore Excursion`, `Jeju Eco Tour`, `Colors of Jeju`, `Jeju’s Journey to Peace`, `The Heritage of Jeju`) + 2026-12-28에 ToursByLocals에서 그룹 안으로 옮겨 통합한 4개(`Hike & Feast: Mt. Halla and Jeju local cuisine`, `A Bite of Jeju`, `2-Day Jeju Vibe`, `3-Day Jeju Vibe`).
+- **Private Signature Tours 9개** = 기존 5개(`Private Shore Excursion`, `Jeju Eco Tour`, `Colors of Jeju`, `Jeju’s Journey to Peace`, `The Heritage of Jeju`) + 2026-12-28에 ToursByLocals에서 그룹 안으로 옮겨 통합한 4개(`Mt. Halla Private Hiking`, `A Bite of Jeju`, `2-Day Jeju Vibe`, `3-Day Jeju Vibe`).
   모두 같은 Signature 배지·카드 버튼(`View Details` + `WhatsApp` +82 10 3485 8818)·모달 CTA(`WhatsApp inquiry` + `Email inquiry`)로 통일되어 있고, ToursByLocals 예약 링크·표기는 모두 제거되었습니다.
   가격은 **8시간 = USD 350 / group** 기준으로 전부 `/ group` 통일:
   - 기존 Signature 5개 — `From USD 350 / group`
-  - `Hike & Feast` (9 hrs) — `From USD 400 / group` (8시간 $350 + 1시간 연장)
+  - `Mt. Halla Private Hiking` (9 hrs) — `From USD 400 / group` (8시간 $350 + 1시간 연장). 2026-12-28 식사(흑돼지 BBQ·생선·막걸리 저녁)를 포함 목록에서 빼고 식사 미포함으로 수정, 코스는 백록담(성판악/관음사)·영실·어리목 중 체력·날씨에 맞춰 유연 선택(정상 필수 아님).
   - `A Bite of Jeju` (3 hrs, walking) — `From USD 150 / group`
   - `2-Day Jeju Vibe` (2 days) — `From USD 700 / group`
   - `3-Day Jeju Vibe` (3 days) — `From USD 1,000 / group`
