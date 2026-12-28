@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JejuVibeTour — Private Jeju Island Tours with Local Guides</title>
-<meta name="description" content="Visit Jeju. Vibe Jeju. Twelve private, small-group tours led by certified local guides — haenyeo culture, Jeju onggi pottery, farm-to-table cooking, signature tours of Jeju’s coast, forest, and history, plus four more also bookable on ToursByLocals: a Hallasan summit hike, a walking food tour, and 2- and 3-day private itineraries. Book direct on WhatsApp.">
+<meta name="description" content="Visit Jeju. Vibe Jeju. Twelve private, small-group tours led by certified local guides — three Exclusive Experiences (haenyeo culture, Jeju onggi pottery, farm-to-table cooking) and nine Private Signature Tours across Jeju’s coast, forest, and history, including a Hallasan summit hike, a walking food tour, and 2- and 3-day private itineraries. Book direct on WhatsApp.">
 <meta name="theme-color" content="#0f1c27">
 <meta property="og:type" content="website">
 <meta property="og:title" content="JejuVibeTour — Private Jeju Island Tours with Local Guides">
-<meta property="og:description" content="Beyond sightseeing—uniquely crafted experiences, only with us. Three Exclusive Experiences, five Private Signature Tours, and four ToursByLocals tours led by certified local guides.">
+<meta property="og:description" content="Beyond sightseeing—uniquely crafted experiences, only with us. Three Exclusive Experiences and nine Private Signature Tours led by certified local guides.">
 <meta property="og:image" content="assets/hero.webp">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
@@ -165,10 +165,6 @@ ul{margin:0}
 .tour-group-head h3{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:clamp(1.5rem,2.4vw,1.95rem)}
 .tour-group-count{display:inline-flex;align-items:center;padding:5px 12px;border-radius:999px;background:var(--terra-tint);border:1px solid var(--terra-soft);font-family:var(--font-body);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra-dark)}
 .tour-group-head p{margin:0;max-width:58ch;font-size:14.6px;line-height:1.6;color:var(--muted)}
-.tours-grid--five{grid-template-columns:repeat(6,1fr)}
-.tours-grid--five .tour-card{grid-column:span 2}
-.tours-grid--five .tour-card:nth-child(4),.tours-grid--five .tour-card:nth-child(5){grid-column:span 3}
-.tours-grid--five .tour-card:nth-child(4) .tour-media,.tours-grid--five .tour-card:nth-child(5) .tour-media{aspect-ratio:16/10}
 
 /* ============ Guides ============ */
 .guides-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:stretch}
@@ -301,13 +297,6 @@ ul{margin:0}
 .note-box ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:14.2px;line-height:1.6;color:var(--ink-soft)}
 .modal-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 
-/* ============ ToursByLocals group ============ */
-.tour-badge--tbl::before{background:#f2c14e}
-.tours-grid--four{grid-template-columns:repeat(2,1fr)}
-.btn-tbl{background:var(--terra-tint);border-color:var(--terra-soft);color:var(--terra-dark)}
-.btn-tbl:hover{background:#f7d6bf;border-color:var(--terra)}
-.tour-tbl-link{margin-top:10px}
-
 /* ============ Responsive ============ */
 @media (min-width:681px) and (max-width:1024px){
   .tours-grid .tour-card:last-child,
@@ -320,9 +309,7 @@ ul{margin:0}
   .guides-grid .guide-card:last-child .guide-body{justify-content:center}
 }
 @media (max-width:1024px){
-  .tours-grid,.tours-grid--five,.guides-grid{grid-template-columns:1fr 1fr}
-  .tours-grid--five .tour-card,.tours-grid--five .tour-card:nth-child(4),.tours-grid--five .tour-card:nth-child(5){grid-column:auto}
-  .tours-grid--five .tour-card:nth-child(4) .tour-media,.tours-grid--five .tour-card:nth-child(5) .tour-media{aspect-ratio:4/3}
+  .tours-grid,.guides-grid{grid-template-columns:1fr 1fr}
   .tours-grid .tour-card:last-child,.guides-grid .guide-card:last-child{grid-column:1 / -1}
   .tours-grid .tour-card:last-child{max-width:none}
   .why-grid{grid-template-columns:1fr;gap:40px}
@@ -353,9 +340,7 @@ ul{margin:0}
   .factbar-wrap{padding:0 18px;margin-top:-52px}
   .factbar{grid-template-columns:1fr;padding:6px}
   .factbar li{padding:12px 14px}
-  .tours-grid,.tours-grid--five,.guides-grid{grid-template-columns:1fr}
-  .tours-grid--five .tour-card,.tours-grid--five .tour-card:nth-child(4),.tours-grid--five .tour-card:nth-child(5){grid-column:auto}
-  .tours-grid--five .tour-card:nth-child(4) .tour-media,.tours-grid--five .tour-card:nth-child(5) .tour-media{aspect-ratio:4/3}
+  .tours-grid,.guides-grid{grid-template-columns:1fr}
   .tour-filter{gap:8px;margin-bottom:32px}
   .filter-btn{padding:10px 14px;font-size:13.5px}
   .tour-group + .tour-group{margin-top:52px;padding-top:44px}
@@ -467,15 +452,14 @@ ul{margin:0}
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Our Tours · 12 Experiences</p>
-        <h2 id="tours-title">Jeju Tours: Exclusive, Signature &amp; ToursByLocals</h2>
-        <p class="section-lead">Twelve private and small-group journeys led in English by certified local guides — three one-of-a-kind Exclusive Experiences, five Private Signature Tours, and four more tours also listed on ToursByLocals, across Jeju’s coast, forest, culture, and history.</p>
+        <h2 id="tours-title">Jeju Tours: Exclusive Experiences &amp; Private Signature Tours</h2>
+        <p class="section-lead">Twelve private and small-group journeys led in English by certified local guides — three one-of-a-kind Exclusive Experiences and nine Private Signature Tours, from a full 8-hour island day to a Hallasan summit hike, a walking food tour, and 2- and 3-day itineraries.</p>
       </div>
 
       <div class="tour-filter" role="group" aria-label="Filter tours by category">
         <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Tours <span class="count">12</span></button>
         <button class="filter-btn" type="button" data-filter="exclusive" aria-pressed="false">Exclusive Experiences <span class="count">3</span></button>
-        <button class="filter-btn" type="button" data-filter="signature" aria-pressed="false">Private Signature Tours <span class="count">5</span></button>
-        <button class="filter-btn" type="button" data-filter="tbl" aria-pressed="false">ToursByLocals <span class="count">4</span></button>
+        <button class="filter-btn" type="button" data-filter="signature" aria-pressed="false">Private Signature Tours <span class="count">9</span></button>
       </div>
 
       <div class="tour-groups">
@@ -578,10 +562,10 @@ ul{margin:0}
 
       <div class="tour-group" id="group-signature" data-group="signature" aria-labelledby="group-signature-title">
         <div class="tour-group-head">
-          <h3 id="group-signature-title">Private Signature Tours <span class="tour-group-count">5 tours</span></h3>
-          <p>Our most-loved days around Jeju’s east coast, forest, culture, and history — private, personal, and fully guided in English.</p>
+          <h3 id="group-signature-title">Private Signature Tours <span class="tour-group-count">9 tours</span></h3>
+          <p>Our most-loved private days around Jeju — coast, forest, culture, history, a Hallasan summit hike, a walking food tour, and 2- and 3-day itineraries. Priced per group: a full 8-hour day is USD 350, multi-day trips start at USD 700 for 2 days and USD 1,000 for 3 days.</p>
         </div>
-        <div class="tours-grid tours-grid--five">
+        <div class="tours-grid">
 
         <!-- Private Shore Excursion: Jeju East Coast Wonders -->
         <article class="tour-card">
@@ -727,21 +711,12 @@ ul{margin:0}
             </div>
           </div>
         </article>
-        </div>
-      </div>
 
-      <div class="tour-group" id="group-tbl" data-group="tbl" aria-labelledby="group-tbl-title">
-        <div class="tour-group-head">
-          <h3 id="group-tbl-title">ToursByLocals <span class="tour-group-count">4 tours</span></h3>
-          <p>Four more tours from Yolly’s ToursByLocals guide page — a Hallasan summit hike with a local feast, a walking food tour, and 2- and 3-day private itineraries. Book instantly on ToursByLocals, or message us on WhatsApp to tailor a date.</p>
-        </div>
-        <div class="tours-grid tours-grid--four">
-
-        <!-- ToursByLocals · Hike &amp; Feast: Mt. Halla and Jeju local cuisine -->
+        <!-- Signature · Hike &amp; Feast: Mt. Halla and Jeju local cuisine -->
         <article class="tour-card">
           <div class="tour-media">
             <img src="assets/tbl-hike-1.webp" alt="The Baengnokdam crater lake at the summit of Hallasan" width="1200" height="900">
-            <span class="tour-badge tour-badge--tbl">ToursByLocals</span>
+            <span class="tour-badge tour-badge--signature">Signature</span>
           </div>
           <div class="tour-body">
             <h3 class="tour-title">Hike &amp; Feast: Mt. Halla and Jeju local cuisine</h3>
@@ -753,27 +728,24 @@ ul{margin:0}
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16V11l2-4h12l2 4v5"/><path d="M4 16h16v3H4z"/><circle cx="7.5" cy="17.5" r="1.4"/><circle cx="16.5" cy="17.5" r="1.4"/></svg>Private car</li>
             </ul>
             <div class="tour-price">
-              <span class="price-line"><span class="amount">From USD 594</span><span class="unit">/ group</span></span>
-              <small>Private hike & dinner · private minivan with driver-guide · via ToursByLocals</small>
+              <span class="price-line"><span class="amount">From USD 400</span><span class="unit">/ group</span></span>
+              <small>Private tour for 1–6 guests · 9 hrs: 8-hour rate USD 350 + 1 extra hour</small>
             </div>
             <div class="tour-actions">
               <button class="btn btn-dark btn-sm" type="button" data-modal="tour-tbl-hike">View Details</button>
-              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%20Hike%20%26%20Feast%3A%20Mt.%20Halla%20and%20Jeju%20local%20cuisine%20tour%20%28ToursByLocals%29." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about Hike &amp; Feast: Mt. Halla and Jeju local cuisine">
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%20Hike%20%26%20Feast%3A%20Mt.%20Halla%20and%20Jeju%20local%20cuisine%20tour." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about Hike &amp; Feast: Mt. Halla and Jeju local cuisine">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
                 WhatsApp
               </a>
             </div>
-            <a class="btn btn-tbl btn-sm btn-block tour-tbl-link" href="https://www.toursbylocals.com/tours/south-korea/jeju/tour-details/hike-and-feast-mt-halla-and-jeju-local-cuisine-6886e84d73b8ea7fb9443203" target="_blank" rel="noopener" aria-label="Book Hike &amp; Feast: Mt. Halla and Jeju local cuisine on ToursByLocals (opens in a new tab)">
-              Book on ToursByLocals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
           </div>
         </article>
 
-        <!-- ToursByLocals · A Bite of Jeju -->
+        <!-- Signature · A Bite of Jeju -->
         <article class="tour-card">
           <div class="tour-media">
             <img src="assets/tbl-bite-1.webp" alt="A platter of Jeju seafood — abalone, octopus, shrimp and shellfish" width="1200" height="1600">
-            <span class="tour-badge tour-badge--tbl">ToursByLocals</span>
+            <span class="tour-badge tour-badge--signature">Signature</span>
           </div>
           <div class="tour-body">
             <h3 class="tour-title">A Bite of Jeju</h3>
@@ -785,27 +757,24 @@ ul{margin:0}
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4.2" r="1.9"/><path d="M11 21l2-5 1-4-3-3-2 4-2 1"/><path d="M14 12l2 3 1 4"/></svg>Walking</li>
             </ul>
             <div class="tour-price">
-              <span class="price-line"><span class="amount">From USD 176</span><span class="unit">/ group</span></span>
-              <small>Walking food tour in old town Jeju · min. 2 guests · via ToursByLocals</small>
+              <span class="price-line"><span class="amount">From USD 150</span><span class="unit">/ group</span></span>
+              <small>Walking food tour in old town Jeju · min. 2 guests · 3-hour walking rate</small>
             </div>
             <div class="tour-actions">
               <button class="btn btn-dark btn-sm" type="button" data-modal="tour-tbl-bite">View Details</button>
-              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%20A%20Bite%20of%20Jeju%20food%20tour%20%28ToursByLocals%29." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about A Bite of Jeju">
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%20A%20Bite%20of%20Jeju%20food%20tour." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about A Bite of Jeju">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
                 WhatsApp
               </a>
             </div>
-            <a class="btn btn-tbl btn-sm btn-block tour-tbl-link" href="https://www.toursbylocals.com/tours/south-korea/jeju/tour-details/a-bite-of-jeju-6a0c0ccdc1289e9f84f4afcf" target="_blank" rel="noopener" aria-label="Book A Bite of Jeju on ToursByLocals (opens in a new tab)">
-              Book on ToursByLocals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
           </div>
         </article>
 
-        <!-- ToursByLocals · 2-Day Jeju Vibe -->
+        <!-- Signature · 2-Day Jeju Vibe -->
         <article class="tour-card">
           <div class="tour-media">
             <img src="assets/tbl-2day-1.webp" alt="Guests on the black rocks at Seopjikoji with the dramatic peak behind" width="1200" height="900">
-            <span class="tour-badge tour-badge--tbl">ToursByLocals</span>
+            <span class="tour-badge tour-badge--signature">Signature</span>
           </div>
           <div class="tour-body">
             <h3 class="tour-title">2-Day Jeju Vibe</h3>
@@ -817,27 +786,24 @@ ul{margin:0}
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16V11l2-4h12l2 4v5"/><path d="M4 16h16v3H4z"/><circle cx="7.5" cy="17.5" r="1.4"/><circle cx="16.5" cy="17.5" r="1.4"/></svg>Private car</li>
             </ul>
             <div class="tour-price">
-              <span class="price-line"><span class="amount">USD 935</span><span class="unit">total</span></span>
-              <small>2-day private tour · your choice of 2 regions · total for your group · via ToursByLocals</small>
+              <span class="price-line"><span class="amount">From USD 700</span><span class="unit">/ group</span></span>
+              <small>Private 2-day tour · your choice of 2 regions · USD 350 per 8-hour day</small>
             </div>
             <div class="tour-actions">
               <button class="btn btn-dark btn-sm" type="button" data-modal="tour-tbl-2day">View Details</button>
-              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%202-Day%20Jeju%20Vibe%20tour%20%28ToursByLocals%29." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about 2-Day Jeju Vibe">
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%202-Day%20Jeju%20Vibe%20tour." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about 2-Day Jeju Vibe">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
                 WhatsApp
               </a>
             </div>
-            <a class="btn btn-tbl btn-sm btn-block tour-tbl-link" href="https://www.toursbylocals.com/tours/south-korea/jeju/tour-details/2-day-jeju-vibe-6a9771db05baf75b86318420" target="_blank" rel="noopener" aria-label="Book 2-Day Jeju Vibe on ToursByLocals (opens in a new tab)">
-              Book on ToursByLocals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
           </div>
         </article>
 
-        <!-- ToursByLocals · 3-Day Jeju Vibe -->
+        <!-- Signature · 3-Day Jeju Vibe -->
         <article class="tour-card">
           <div class="tour-media">
             <img src="assets/tbl-3day-1.webp" alt="A spring meadow with red camellia blossoms on the ridge" width="1200" height="800">
-            <span class="tour-badge tour-badge--tbl">ToursByLocals</span>
+            <span class="tour-badge tour-badge--signature">Signature</span>
           </div>
           <div class="tour-body">
             <h3 class="tour-title">3-Day Jeju Vibe</h3>
@@ -849,19 +815,16 @@ ul{margin:0}
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16V11l2-4h12l2 4v5"/><path d="M4 16h16v3H4z"/><circle cx="7.5" cy="17.5" r="1.4"/><circle cx="16.5" cy="17.5" r="1.4"/></svg>Private car</li>
             </ul>
             <div class="tour-price">
-              <span class="price-line"><span class="amount">USD 1,430</span><span class="unit">total</span></span>
-              <small>3-day private tour · East, South &amp; West Jeju · total for your group · via ToursByLocals</small>
+              <span class="price-line"><span class="amount">From USD 1,000</span><span class="unit">/ group</span></span>
+              <small>Private 3-day tour · East, South &amp; West Jeju · 3 full days for your group</small>
             </div>
             <div class="tour-actions">
               <button class="btn btn-dark btn-sm" type="button" data-modal="tour-tbl-3day">View Details</button>
-              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%203-Day%20Jeju%20Vibe%20tour%20%28ToursByLocals%29." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about 3-Day Jeju Vibe">
+              <a class="btn btn-wa btn-sm" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%203-Day%20Jeju%20Vibe%20tour." target="_blank" rel="noopener" aria-label="WhatsApp inquiry about 3-Day Jeju Vibe">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
                 WhatsApp
               </a>
             </div>
-            <a class="btn btn-tbl btn-sm btn-block tour-tbl-link" href="https://www.toursbylocals.com/tours/south-korea/jeju/tour-details/3-day-jeju-vibe-6a977852bbeae7dbeacf4d55" target="_blank" rel="noopener" aria-label="Book 3-Day Jeju Vibe on ToursByLocals (opens in a new tab)">
-              Book on ToursByLocals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-            </a>
           </div>
         </article>
 
@@ -884,7 +847,7 @@ ul{margin:0}
 
         <article class="guide-card">
           <div class="guide-photo">
-            <img src="assets/guide-yolly.webp" alt="YongChan Choi (Yolly) smiling in a tangerine grove in Jeju" width="800" height="1000">
+            <img src="assets/guide-yolly.webp" alt="YongChan Choi (Yolly) smiling at the wine fountain on the Camino de Santiago" width="800" height="1000">
           </div>
           <div class="guide-body">
             <h3 class="guide-name">YongChan CHOI (Yolly)</h3>
@@ -1010,16 +973,16 @@ ul{margin:0}
           <div class="faq-a"><p>Message us on WhatsApp at +82 10 3485 8818 or email admin@jejuvibetour.kr with your dates, group size, and the tour you’re interested in. We’ll reply with availability and a simple next step—no platform fees, no middlemen.</p></div>
         </details>
         <details class="faq-item">
-          <summary>What are the ToursByLocals tours?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-          <div class="faq-a"><p>These four tours are also listed on our ToursByLocals guide profile — the 2-Day and 3-Day Jeju Vibe itineraries, a walking food tour in Jeju’s old town, and our Hallasan summit hike. You can book them instantly on ToursByLocals (the price shown in USD is the ToursByLocals listing price), or message us on WhatsApp to arrange a custom date or a private version.</p></div>
+          <summary>How are the Private Signature Tours priced?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+          <div class="faq-a"><p>All Private Signature Tours are priced per group, and every price is quoted in USD. A full 8-hour day is USD 350 for your group. The 9-hour Hallasan <em>Hike &amp; Feast</em> is USD 400, the 3-hour walking food tour <em>A Bite of Jeju</em> is USD 150, <em>2-Day Jeju Vibe</em> is USD 700, and <em>3-Day Jeju Vibe</em> is USD 1,000. Message us on WhatsApp at +82 10 3485 8818 or email admin@jejuvibetour.kr to check dates and book directly — no platform fees.</p></div>
         </details>
         <details class="faq-item">
           <summary>How big will my group be?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-          <div class="faq-a"><p>Every tour is private or small-group. Exclusive Experiences are private days for 1–5 guests depending on the tour (Haenyeo for a Day 1–2, Onggi Masterclass 1–4, Farm-to-Table 2–5). Private Signature Tours are private groups of up to 7 guests.</p></div>
+          <div class="faq-a"><p>Every tour is private or small-group. Exclusive Experiences are private days for 1–5 guests depending on the tour (Haenyeo for a Day 1–2, Onggi Masterclass 1–4, Farm-to-Table 2–5). Private Signature Tours are private groups of up to 7 guests on the day tours, up to 6 on the Hallasan hike and multi-day itineraries, and up to 10 on the A Bite of Jeju walking food tour.</p></div>
         </details>
         <details class="faq-item">
           <summary>Are lunch and drinks included?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-          <div class="faq-a"><p>Lunch is included on the Haenyeo for a Day and Farm-to-Table tours (drinks are not). On our Private Signature Tours, lunch and drinks are not included—your guide will stop at a local restaurant or market where you can choose your own meal, and dietary needs can be arranged in advance.</p></div>
+          <div class="faq-a"><p>Lunch is included on the Haenyeo for a Day and Farm-to-Table tours (drinks are not). On most Private Signature Tours, lunch and drinks are not included—your guide will stop at a local restaurant or market where you can choose your own meal, and dietary needs can be arranged in advance. The exception is the Hallasan <em>Hike &amp; Feast</em>, which includes a local dinner, and <em>A Bite of Jeju</em>, which includes food and drinks.</p></div>
         </details>
         <details class="faq-item">
           <summary>What happens if it rains?<span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
@@ -1083,7 +1046,7 @@ ul{margin:0}
       <div>
         <h4>Explore</h4>
         <ul>
-          <li><a href="#tours">Tours — Exclusive, Signature &amp; ToursByLocals</a></li>
+          <li><a href="#tours">Tours — Exclusive &amp; Private Signature</a></li>
           <li><a href="#guides">Meet Our Guides</a></li>
           <li><a href="#why">Why Book Direct</a></li>
           <li><a href="#faq">Good to Know</a></li>
@@ -1842,7 +1805,7 @@ ul{margin:0}
   </div>
 </div>
 
-<!-- ================= MODAL: ToursByLocals · Hike &amp; Feast: Mt. Halla and Jeju local cuisine ================= -->
+<!-- ================= MODAL: SIGNATURE · Hike &amp; Feast: Mt. Halla and Jeju local cuisine ================= -->
 <div class="modal" id="tour-tbl-hike" role="dialog" aria-modal="true" aria-labelledby="tour-tbl-hike-title" hidden>
   <div class="modal-backdrop" data-close></div>
   <div class="modal-shell">
@@ -1862,7 +1825,7 @@ ul{margin:0}
         <button class="thumb" type="button" data-src="assets/tbl-hike-9.webp" data-alt="Golden grasses on the slopes of Hallasan"><img src="assets/tbl-hike-9.webp" alt="Golden grasses on the slopes of Hallasan" width="1200" height="900"></button>
       </div>
       <div class="modal-body">
-        <p class="eyebrow">ToursByLocals · Private Tour · Jeju Island</p>
+        <p class="eyebrow">Private Signature Tour · Hallasan &amp; Cuisine</p>
         <h3 id="tour-tbl-hike-title">Hike &amp; Feast: Mt. Halla and Jeju local cuisine</h3>
         <p class="modal-lead">From summit to supper: Jeju’s nature and cuisine with a local guide — Hallasan’s peak in the morning, a Jeju feast in the evening.</p>
         <ul class="modal-facts">
@@ -1871,8 +1834,8 @@ ul{margin:0}
           <li><span>Group size</span><strong>1–6 guests</strong></li>
           <li><span>Transport</span><strong>Private car</strong></li>
         </ul>
-        <div class="modal-price"><span class="amount">From USD 594</span><span class="unit">/ group</span></div>
-        <p class="modal-price-note">Private tour for 1–6 guests, priced per group. Price mirrors the ToursByLocals listing in USD.</p>
+        <div class="modal-price"><span class="amount">From USD 400</span><span class="unit">/ group</span></div>
+        <p class="modal-price-note">Private tour for 1–6 guests, priced per group · 9 hrs: 8-hour rate USD 350 + 1 extra hour.</p>
 
         <h4>Overview</h4>
         <p>Join a full-day adventure from the peak of Hallasan (1,947 m), South Korea’s highest mountain, to a table filled with the rich flavors of Jeju. As we hike this dormant volcano, you’ll witness unique ecological zones — from lush evergreen forests to alpine shrubs — shaped by altitude and climate.</p>
@@ -1911,26 +1874,23 @@ ul{margin:0}
           <ul>
             <li>Schedules can be rearranged depending on weather conditions and where you stay.</li>
             <li>Hallasan summit trails operate with timed entry — your guide will confirm the reservation and the best course for your date.</li>
-            <li>Kid friendly · Activity level High · ToursByLocals — Tour reference 1430201 · no reviews yet.</li>
+            <li>Kid friendly · Activity level High.</li>
           </ul>
         </div>
 
         <div class="modal-cta">
-          <a class="btn btn-tbl" href="https://www.toursbylocals.com/tours/south-korea/jeju/tour-details/hike-and-feast-mt-halla-and-jeju-local-cuisine-6886e84d73b8ea7fb9443203" target="_blank" rel="noopener">
-            Book on ToursByLocals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%20Hike%20%26%20Feast%3A%20Mt.%20Halla%20and%20Jeju%20local%20cuisine%20tour%20%28ToursByLocals%29." target="_blank" rel="noopener">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%20Hike%20%26%20Feast%3A%20Mt.%20Halla%20and%20Jeju%20local%20cuisine%20tour." target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
             WhatsApp inquiry
           </a>
-          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20Hike%20%26%20Feast%3A%20Mt.%20Halla%20and%20Jeju%20local%20cuisine%20%28ToursByLocals%29">Email inquiry</a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20Hike%20%26%20Feast%3A%20Mt.%20Halla%20and%20Jeju%20local%20cuisine">Email inquiry</a>
         </div>
       </div>
     </div>
   </div>
 </div>
 
-<!-- ================= MODAL: ToursByLocals · A Bite of Jeju ================= -->
+<!-- ================= MODAL: SIGNATURE · A Bite of Jeju ================= -->
 <div class="modal" id="tour-tbl-bite" role="dialog" aria-modal="true" aria-labelledby="tour-tbl-bite-title" hidden>
   <div class="modal-backdrop" data-close></div>
   <div class="modal-shell">
@@ -1947,7 +1907,7 @@ ul{margin:0}
         <button class="thumb" type="button" data-src="assets/tbl-bite-5.webp" data-alt="Grilled black pork on a tabletop grill with banchan"><img src="assets/tbl-bite-5.webp" alt="Grilled black pork on a tabletop grill with banchan" width="1200" height="900"></button>
       </div>
       <div class="modal-body">
-        <p class="eyebrow">ToursByLocals · Private Tour · Jeju Island</p>
+        <p class="eyebrow">Private Signature Tour · Jeju Old Town</p>
         <h3 id="tour-tbl-bite-title">A Bite of Jeju</h3>
         <p class="modal-lead">Authentic food and culture tour — fresh seafood, black pork, and the flavours locals love in Jeju’s historic downtown.</p>
         <ul class="modal-facts">
@@ -1956,8 +1916,8 @@ ul{margin:0}
           <li><span>Group size</span><strong>1–10 guests</strong></li>
           <li><span>Transport</span><strong>Walking</strong></li>
         </ul>
-        <div class="modal-price"><span class="amount">From USD 176</span><span class="unit">/ group</span></div>
-        <p class="modal-price-note">Priced on a minimum of 2 participants — solo travellers are welcome, but the 2-person base rate applies. Price mirrors the ToursByLocals listing in USD.</p>
+        <div class="modal-price"><span class="amount">From USD 150</span><span class="unit">/ group</span></div>
+        <p class="modal-price-note">Priced per group on a minimum of 2 participants — solo travellers are welcome, but the 2-person base rate applies · 3-hour walking tour.</p>
 
         <h4>Overview</h4>
         <p>Jeju cuisine is incredibly diverse, blessed with fresh fish and seafood caught straight from the sea, year-round green vegetables, and root vegetables like carrots and radishes that are considered the best in Korea. From the island’s famous black pork to sweet, tangy seasonal citrus fruits and traditional desserts like Omegitteok, its flavors are beyond words.</p>
@@ -1991,26 +1951,23 @@ ul{margin:0}
           <ul>
             <li>Choose the Lunch option (11:00–14:00) or the Dinner option (17:00–20:00 / 18:00–21:00) when you book.</li>
             <li>Meeting point: 19 Gwandeok-ro, Jeju-si — in the historical heart of Jeju, within easy walking distance of Dongmun Traditional Market.</li>
-            <li>Activity level Light · ToursByLocals — Tour reference 1785647 · no reviews yet.</li>
+            <li>Activity level Light · 3-hour walking tour.</li>
           </ul>
         </div>
 
         <div class="modal-cta">
-          <a class="btn btn-tbl" href="https://www.toursbylocals.com/tours/south-korea/jeju/tour-details/a-bite-of-jeju-6a0c0ccdc1289e9f84f4afcf" target="_blank" rel="noopener">
-            Book on ToursByLocals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%20A%20Bite%20of%20Jeju%20food%20tour%20%28ToursByLocals%29." target="_blank" rel="noopener">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%20A%20Bite%20of%20Jeju%20food%20tour." target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
             WhatsApp inquiry
           </a>
-          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20A%20Bite%20of%20Jeju%20%28ToursByLocals%29">Email inquiry</a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%20A%20Bite%20of%20Jeju">Email inquiry</a>
         </div>
       </div>
     </div>
   </div>
 </div>
 
-<!-- ================= MODAL: ToursByLocals · 2-Day Jeju Vibe ================= -->
+<!-- ================= MODAL: SIGNATURE · 2-Day Jeju Vibe ================= -->
 <div class="modal" id="tour-tbl-2day" role="dialog" aria-modal="true" aria-labelledby="tour-tbl-2day-title" hidden>
   <div class="modal-backdrop" data-close></div>
   <div class="modal-shell">
@@ -2030,7 +1987,7 @@ ul{margin:0}
         <button class="thumb" type="button" data-src="assets/tbl-2day-8.webp" data-alt="The Baengnokdam summit stone on the wooden deck"><img src="assets/tbl-2day-8.webp" alt="The Baengnokdam summit stone on the wooden deck" width="1080" height="1440"></button>
       </div>
       <div class="modal-body">
-        <p class="eyebrow">ToursByLocals · Private Tour · Jeju Island</p>
+        <p class="eyebrow">Private Signature Tour · Multi-Day Jeju</p>
         <h3 id="tour-tbl-2day-title">2-Day Jeju Vibe</h3>
         <p class="modal-lead">Two days, two regions — choose any two of East, South, and West Jeju, or let your guide design the route around what you love.</p>
         <ul class="modal-facts">
@@ -2039,8 +1996,8 @@ ul{margin:0}
           <li><span>Group size</span><strong>1–6 guests</strong></li>
           <li><span>Transport</span><strong>Private car</strong></li>
         </ul>
-        <div class="modal-price"><span class="amount">USD 935</span><span class="unit">total</span></div>
-        <p class="modal-price-note">Private 2-day tour for 1–6 guests, priced as a total for your group. Price mirrors the ToursByLocals listing in USD.</p>
+        <div class="modal-price"><span class="amount">From USD 700</span><span class="unit">/ group</span></div>
+        <p class="modal-price-note">Private 2-day tour for 1–6 guests · USD 350 per 8-hour day, priced per group.</p>
 
         <h4>Overview</h4>
         <p>This tour lets you enjoy the diverse charm of Jeju over two days. You can choose any two regions among East, South, and West Jeju. Each area features stunning scenery, rich history and culture, fun activities, and delicious local food. If you want to experience Jeju more actively beyond typical sightseeing, you can add hands-on activities to truly feel the Jeju vibe. I can also customize the entire itinerary based on your interests.</p>
@@ -2076,26 +2033,23 @@ ul{margin:0}
           <h4>Good to know</h4>
           <ul>
             <li>Choose any two areas among East, South, and West Jeju — the route, sights, activities, and food choices are fully customizable.</li>
-            <li>Kid friendly · ToursByLocals — Tour reference 1824119 · no reviews yet.</li>
+            <li>Kid friendly · fully customizable route.</li>
           </ul>
         </div>
 
         <div class="modal-cta">
-          <a class="btn btn-tbl" href="https://www.toursbylocals.com/tours/south-korea/jeju/tour-details/2-day-jeju-vibe-6a9771db05baf75b86318420" target="_blank" rel="noopener">
-            Book on ToursByLocals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%202-Day%20Jeju%20Vibe%20tour%20%28ToursByLocals%29." target="_blank" rel="noopener">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%202-Day%20Jeju%20Vibe%20tour." target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
             WhatsApp inquiry
           </a>
-          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%202-Day%20Jeju%20Vibe%20%28ToursByLocals%29">Email inquiry</a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%202-Day%20Jeju%20Vibe">Email inquiry</a>
         </div>
       </div>
     </div>
   </div>
 </div>
 
-<!-- ================= MODAL: ToursByLocals · 3-Day Jeju Vibe ================= -->
+<!-- ================= MODAL: SIGNATURE · 3-Day Jeju Vibe ================= -->
 <div class="modal" id="tour-tbl-3day" role="dialog" aria-modal="true" aria-labelledby="tour-tbl-3day-title" hidden>
   <div class="modal-backdrop" data-close></div>
   <div class="modal-shell">
@@ -2112,7 +2066,7 @@ ul{margin:0}
         <button class="thumb" type="button" data-src="assets/tbl-3day-6.webp" data-alt="A traditional thatched Jeju house"><img src="assets/tbl-3day-6.webp" alt="A traditional thatched Jeju house" width="1147" height="806"></button>
       </div>
       <div class="modal-body">
-        <p class="eyebrow">ToursByLocals · Private Tour · Jeju Island</p>
+        <p class="eyebrow">Private Signature Tour · Multi-Day Jeju</p>
         <h3 id="tour-tbl-3day-title">3-Day Jeju Vibe</h3>
         <p class="modal-lead">Three days across the whole island — explore East, South, and West Jeju, or tailor the route to your favourite places.</p>
         <ul class="modal-facts">
@@ -2121,8 +2075,8 @@ ul{margin:0}
           <li><span>Group size</span><strong>1–6 guests</strong></li>
           <li><span>Transport</span><strong>Private car</strong></li>
         </ul>
-        <div class="modal-price"><span class="amount">USD 1,430</span><span class="unit">total</span></div>
-        <p class="modal-price-note">Private 3-day tour for 1–6 guests, priced as a total for your group. Price mirrors the ToursByLocals listing in USD.</p>
+        <div class="modal-price"><span class="amount">From USD 1,000</span><span class="unit">/ group</span></div>
+        <p class="modal-price-note">Private 3-day tour for 1–6 guests · 3 full days, priced per group.</p>
 
         <h4>Overview</h4>
         <p>This tour lets you enjoy the diverse charm of Jeju over three days. You can explore all three major regions — East, South, and West Jeju — or customize the itinerary to focus on your favorite areas. Each region features stunning scenery, rich history and culture, fun activities, and delicious local food. If you want to experience Jeju more actively beyond typical sightseeing, you can add hands-on activities to truly feel the Jeju vibe. I can also customize the entire itinerary based on your interests.</p>
@@ -2160,19 +2114,15 @@ ul{margin:0}
           <h4>Good to know</h4>
           <ul>
             <li>Explore all three regions — East, South, and West — or customize the route to your favourite areas; the route, sights, activities, and food choices are fully flexible.</li>
-            <li>ToursByLocals — Tour reference 1824120 · no reviews yet.</li>
           </ul>
         </div>
 
         <div class="modal-cta">
-          <a class="btn btn-tbl" href="https://www.toursbylocals.com/tours/south-korea/jeju/tour-details/3-day-jeju-vibe-6a977852bbeae7dbeacf4d55" target="_blank" rel="noopener">
-            Book on ToursByLocals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%203-Day%20Jeju%20Vibe%20tour%20%28ToursByLocals%29." target="_blank" rel="noopener">
+          <a class="btn btn-wa" href="https://api.whatsapp.com/send?phone=821034858818&amp;text=Hello%20JejuVibeTour%21%20I%27m%20interested%20in%20the%203-Day%20Jeju%20Vibe%20tour." target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.05 4.91A9.82 9.82 0 0 0 12.05 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.004c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.91-7.01zm-7 15.2h-.004a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.06 0 1.22.88 2.4 1.01 2.56.12.17 1.74 2.66 4.22 3.73.59.26 1.05.41 1.41.52.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
             WhatsApp inquiry
           </a>
-          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%203-Day%20Jeju%20Vibe%20%28ToursByLocals%29">Email inquiry</a>
+          <a class="btn btn-outline-dark" href="mailto:admin@jejuvibetour.kr?subject=Inquiry%3A%203-Day%20Jeju%20Vibe">Email inquiry</a>
         </div>
       </div>
     </div>
