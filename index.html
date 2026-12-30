@@ -123,6 +123,8 @@ ul{margin:0}
 .eyebrow{display:inline-flex;align-items:center;gap:12px;margin:0 0 4px;font-family:var(--font-body);font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--terra)}
 .eyebrow::before{content:"";width:30px;height:1px;background:currentColor}
 .section-head h2{margin:10px 0 16px;font-size:clamp(2rem,3.8vw,2.95rem)}
+.section-head h2.has-count{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.section-head h2.has-count .tour-group-count{transform:translateY(3px)}
 .section-lead{font-size:1.06rem;line-height:1.68;color:var(--ink-soft);max-width:62ch;margin:0}
 
 /* ============ Tours ============ */
@@ -150,17 +152,12 @@ ul{margin:0}
 .tour-actions .btn-wa{flex:0 0 auto;padding-left:15px;padding-right:15px}
 .tour-badge--signature::before{background:#8cc8ea}
 
-/* ============ Tour filter & groups ============ */
+/* ============ Tour quick links & groups ============ */
 .tour-filter{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 42px}
-.filter-btn{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:var(--cream);color:var(--ink-soft);font-family:var(--font-body);font-size:14.5px;font-weight:600;line-height:1.2;cursor:pointer;transition:background-color .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease}
+.filter-btn{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border-radius:999px;border:1px solid var(--line);background:var(--cream);color:var(--ink-soft);font-family:var(--font-body);font-size:14.5px;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;transition:background-color .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease}
 .filter-btn:hover{border-color:var(--basalt-800);color:var(--ink)}
 .filter-btn .count{display:inline-grid;place-items:center;min-width:24px;height:22px;padding:0 7px;border-radius:999px;background:var(--sand);border:1px solid var(--line);font-size:12px;font-weight:700;color:var(--ink-soft)}
-.filter-btn.is-active{background:var(--basalt-900);border-color:var(--basalt-900);color:#fff;box-shadow:0 8px 20px rgba(12,22,31,.18)}
-.filter-btn.is-active .count{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.24);color:#fff}
 .tour-group{scroll-margin-top:96px}
-.tour-group[hidden]{display:none}
-.tour-group + .tour-group{margin-top:78px;padding-top:64px;border-top:1px dashed var(--line)}
-.tour-groups.is-filtered .tour-group + .tour-group{margin-top:0;padding-top:0;border-top:0}
 .tour-group-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 28px;margin:0 0 26px}
 .tour-group-head h3{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:clamp(1.5rem,2.4vw,1.95rem)}
 .tour-group-count{display:inline-flex;align-items:center;padding:5px 12px;border-radius:999px;background:var(--terra-tint);border:1px solid var(--terra-soft);font-family:var(--font-body);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--terra-dark)}
@@ -343,7 +340,6 @@ ul{margin:0}
   .tours-grid,.guides-grid{grid-template-columns:1fr}
   .tour-filter{gap:8px;margin-bottom:32px}
   .filter-btn{padding:10px 14px;font-size:13.5px}
-  .tour-group + .tour-group{margin-top:52px;padding-top:44px}
   .modal{padding:0;align-items:flex-end}
   .modal-shell{max-height:94vh;width:100%}
   .modal-panel{border-radius:22px 22px 0 0}
@@ -447,7 +443,7 @@ ul{margin:0}
     </ul>
   </div>
 
-  <!-- ================= TOURS ================= -->
+  <!-- ================= TOURS · EXCLUSIVE EXPERIENCES ================= -->
   <section class="section" id="tours" aria-labelledby="tours-title">
     <div class="container">
       <div class="section-head">
@@ -456,14 +452,13 @@ ul{margin:0}
         <p class="section-lead">Twelve private and small-group journeys led in English by certified local guides — three one-of-a-kind Exclusive Experiences and nine Private Signature Tours, from a full 8-hour island day to a private Mt. Halla hike, a walking food tour, and 2- and 3-day itineraries.</p>
       </div>
 
-      <div class="tour-filter" role="group" aria-label="Filter tours by category">
-        <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Tours <span class="count">12</span></button>
-        <button class="filter-btn" type="button" data-filter="exclusive" aria-pressed="false">Exclusive Experiences <span class="count">3</span></button>
-        <button class="filter-btn" type="button" data-filter="signature" aria-pressed="false">Private Signature Tours <span class="count">9</span></button>
-      </div>
+      <nav class="tour-filter" aria-label="Jump to a tour category">
+        <a class="filter-btn" href="#tours">All Tours <span class="count">12</span></a>
+        <a class="filter-btn" href="#group-exclusive">Exclusive Experiences <span class="count">3</span></a>
+        <a class="filter-btn" href="#group-signature">Private Signature Tours <span class="count">9</span></a>
+      </nav>
 
-      <div class="tour-groups">
-      <div class="tour-group" id="group-exclusive" data-group="exclusive" aria-labelledby="group-exclusive-title">
+      <div class="tour-group" id="group-exclusive" aria-labelledby="group-exclusive-title">
         <div class="tour-group-head">
           <h3 id="group-exclusive-title">Exclusive Experiences <span class="tour-group-count">3 tours</span></h3>
           <p>One-of-a-kind days crafted and hosted by our own guides — you won’t find these anywhere else.</p>
@@ -559,11 +554,92 @@ ul{margin:0}
 
         </div>
       </div>
+    </div>
+  </section>
 
-      <div class="tour-group" id="group-signature" data-group="signature" aria-labelledby="group-signature-title">
-        <div class="tour-group-head">
-          <h3 id="group-signature-title">Private Signature Tours <span class="tour-group-count">9 tours</span></h3>
-          <p>Our most-loved private days around Jeju — coast, forest, culture, history, a private Mt. Halla hike, a walking food tour, and 2- and 3-day itineraries. Priced per group: a full 8-hour day is USD 350, the 9-hour Mt. Halla Private Hiking is USD 420, multi-day trips start at USD 700 for 2 days and USD 1,000 for 3 days.</p>
+  <!-- ================= GUIDES ================= -->
+  <section class="section section-alt" id="guides" aria-labelledby="guides-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Meet Our Guides</p>
+        <h2 id="guides-title">Meet Our Guides</h2>
+        <p class="section-lead">Every JejuVibeTour day is led by one of our three local guides—certified, English-speaking, and genuinely in love with the island.</p>
+      </div>
+
+      <div class="guides-grid">
+
+        <article class="guide-card">
+          <div class="guide-photo">
+            <img src="assets/guide-yolly.webp" alt="YongChan Choi (Yolly) smiling at the wine fountain on the Camino de Santiago" width="800" height="1000">
+          </div>
+          <div class="guide-body">
+            <h3 class="guide-name">YongChan CHOI (Yolly)</h3>
+            <p class="guide-role">Historian · Author · Foodie</p>
+            <div class="guide-bio">
+              <p>Hello! Before becoming a full-time guide, I worked at a local history research foundation—an experience that gave me a deep appreciation for Jeju’s history, character, and cultural identity, which I love sharing with travelers from around the world.</p>
+              <p>I’m also a passionate hiker, cyclist, and published author of <em>Living for Leaving</em> (《떠나기 위한 삶》), a bilingual Korean–English travel essay about my hiking and cycling journeys at home and abroad. (<a href="https://litt.ly/livingforleaving_/sale/cdvsMq2" target="_blank" rel="noopener">eBook: litt.ly/livingforleaving_</a>)</p>
+              <p>As a serious foodie, I also hold a Craftsman Cook Certification and love leading guests to authentic local flavors. I look forward to welcoming you to Jeju and sharing its stories, landscapes, and tastes.</p>
+            </div>
+            <a class="book-card" href="https://litt.ly/livingforleaving_/sale/cdvsMq2" target="_blank" rel="noopener" aria-label="Living for Leaving (《떠나기 위한 삶》), a bilingual Korean–English book — get the eBook on litt.ly">
+              <img class="book-cover" src="assets/book-cover.jpg" alt="Book cover of Living for Leaving (《떠나기 위한 삶》), a bilingual Korean–English book by YongChan Choi" width="700" height="946">
+              <span class="book-info">
+                <span class="book-kicker">Yolly’s book · eBook</span>
+                <span class="book-title">Living for Leaving</span>
+                <span class="book-sub">《떠나기 위한 삶》 · Bilingual Korean–English</span>
+                <span class="book-cta">Get the eBook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+              </span>
+            </a>
+            <ul class="guide-tags" aria-label="Specialties">
+              <li>Jeju history</li><li>Hallasan hikes</li><li>Craftsman Cook</li><li>Published author</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card">
+          <div class="guide-photo">
+            <img src="assets/guide-jessica.webp" alt="YoungJoo Jun (Jessica) smiling at a café table" width="800" height="1000">
+          </div>
+          <div class="guide-body">
+            <h3 class="guide-name">YoungJoo Jun (Jessica)</h3>
+            <p class="guide-role">Certified World Natural Heritage Interpreter</p>
+            <div class="guide-bio">
+              <p>Hi there! I’m Jessica, a certified World Natural Heritage Interpreter who has called Jeju home for the past 16 years. Living here with my British husband and our dog, Minnie, has given me a unique, multicultural perspective on the island’s life and traditions.</p>
+              <p>My tours go beyond the typical guidebook: I offer deep insights into Jeju’s mysterious geology and culture through engaging storytelling. Whether we’re hiking up a volcanic oreum on a sunny day or enjoying a scenic coastal drive with a stop at a cozy local café when it’s cloudy, I tailor every journey to fit the island’s ever-changing mood. Join me for a relaxing walk to hear the “real” stories of Jeju—I can’t wait to share this beautiful island with you!</p>
+            </div>
+            <ul class="guide-tags" aria-label="Specialties">
+              <li>World Natural Heritage</li><li>Oreum hikes</li><li>Storytelling</li><li>Slow travel</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="guide-card">
+          <div class="guide-photo">
+            <img src="assets/guide-han.webp" alt="Myung Hwan Oh (Han) sitting on a mountain ridge" width="800" height="1000">
+          </div>
+          <div class="guide-body">
+            <h3 class="guide-name">Myung Hwan OH (Han)</h3>
+            <p class="guide-role">Local Host · Storyteller</p>
+            <div class="guide-bio">
+              <p>Annyeonghaseyo! I was born in Seoul, but today I call Jeju Island my home, where I live with my family. After leaving the fast-paced life of the city, I fell in love with Jeju’s peaceful nature, vibrant culture, and the warmth of its people. Now, one of my greatest joys is sharing this special place with travelers from all over the world.</p>
+              <p>My goal is to make your journey in Jeju not just a trip, but a truly meaningful experience you will always remember. With warmth and care, I look forward to welcoming you to my island home. Gamsahamnida!</p>
+            </div>
+            <ul class="guide-tags" aria-label="Specialties">
+              <li>Nature &amp; culture</li><li>Family friendly</li><li>Local insider</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TOURS · PRIVATE SIGNATURE ================= -->
+  <section class="section" id="signature" aria-labelledby="group-signature-title">
+    <div class="container">
+      <div class="tour-group" id="group-signature" aria-labelledby="group-signature-title">
+        <div class="section-head">
+          <h2 id="group-signature-title" class="has-count">Private Signature Tours <span class="tour-group-count">9 tours</span></h2>
+          <p class="section-lead">Our most-loved private days around Jeju — coast, forest, culture, history, a private Mt. Halla hike, a walking food tour, and 2- and 3-day itineraries. Priced per group: a full 8-hour day is USD 350, the 9-hour Mt. Halla Private Hiking is USD 420, multi-day trips start at USD 700 for 2 days and USD 1,000 for 3 days.</p>
         </div>
         <div class="tours-grid">
 
@@ -829,83 +905,6 @@ ul{margin:0}
         </article>
 
         </div>
-      </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= GUIDES ================= -->
-  <section class="section section-alt" id="guides" aria-labelledby="guides-title">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Meet Our Guides</p>
-        <h2 id="guides-title">Meet Our Guides</h2>
-        <p class="section-lead">Every JejuVibeTour day is led by one of our three local guides—certified, English-speaking, and genuinely in love with the island.</p>
-      </div>
-
-      <div class="guides-grid">
-
-        <article class="guide-card">
-          <div class="guide-photo">
-            <img src="assets/guide-yolly.webp" alt="YongChan Choi (Yolly) smiling at the wine fountain on the Camino de Santiago" width="800" height="1000">
-          </div>
-          <div class="guide-body">
-            <h3 class="guide-name">YongChan CHOI (Yolly)</h3>
-            <p class="guide-role">Historian · Author · Foodie</p>
-            <div class="guide-bio">
-              <p>Hello! Before becoming a full-time guide, I worked at a local history research foundation—an experience that gave me a deep appreciation for Jeju’s history, character, and cultural identity, which I love sharing with travelers from around the world.</p>
-              <p>I’m also a passionate hiker, cyclist, and published author of <em>Living for Leaving</em> (《떠나기 위한 삶》), a bilingual Korean–English travel essay about my hiking and cycling journeys at home and abroad. (<a href="https://litt.ly/livingforleaving_/sale/cdvsMq2" target="_blank" rel="noopener">eBook: litt.ly/livingforleaving_</a>)</p>
-              <p>As a serious foodie, I also hold a Craftsman Cook Certification and love leading guests to authentic local flavors. I look forward to welcoming you to Jeju and sharing its stories, landscapes, and tastes.</p>
-            </div>
-            <a class="book-card" href="https://litt.ly/livingforleaving_/sale/cdvsMq2" target="_blank" rel="noopener" aria-label="Living for Leaving (《떠나기 위한 삶》), a bilingual Korean–English book — get the eBook on litt.ly">
-              <img class="book-cover" src="assets/book-cover.jpg" alt="Book cover of Living for Leaving (《떠나기 위한 삶》), a bilingual Korean–English book by YongChan Choi" width="700" height="946">
-              <span class="book-info">
-                <span class="book-kicker">Yolly’s book · eBook</span>
-                <span class="book-title">Living for Leaving</span>
-                <span class="book-sub">《떠나기 위한 삶》 · Bilingual Korean–English</span>
-                <span class="book-cta">Get the eBook <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-              </span>
-            </a>
-            <ul class="guide-tags" aria-label="Specialties">
-              <li>Jeju history</li><li>Hallasan hikes</li><li>Craftsman Cook</li><li>Published author</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="guide-card">
-          <div class="guide-photo">
-            <img src="assets/guide-jessica.webp" alt="YoungJoo Jun (Jessica) smiling at a café table" width="800" height="1000">
-          </div>
-          <div class="guide-body">
-            <h3 class="guide-name">YoungJoo Jun (Jessica)</h3>
-            <p class="guide-role">Certified World Natural Heritage Interpreter</p>
-            <div class="guide-bio">
-              <p>Hi there! I’m Jessica, a certified World Natural Heritage Interpreter who has called Jeju home for the past 16 years. Living here with my British husband and our dog, Minnie, has given me a unique, multicultural perspective on the island’s life and traditions.</p>
-              <p>My tours go beyond the typical guidebook: I offer deep insights into Jeju’s mysterious geology and culture through engaging storytelling. Whether we’re hiking up a volcanic oreum on a sunny day or enjoying a scenic coastal drive with a stop at a cozy local café when it’s cloudy, I tailor every journey to fit the island’s ever-changing mood. Join me for a relaxing walk to hear the “real” stories of Jeju—I can’t wait to share this beautiful island with you!</p>
-            </div>
-            <ul class="guide-tags" aria-label="Specialties">
-              <li>World Natural Heritage</li><li>Oreum hikes</li><li>Storytelling</li><li>Slow travel</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="guide-card">
-          <div class="guide-photo">
-            <img src="assets/guide-han.webp" alt="Myung Hwan Oh (Han) sitting on a mountain ridge" width="800" height="1000">
-          </div>
-          <div class="guide-body">
-            <h3 class="guide-name">Myung Hwan OH (Han)</h3>
-            <p class="guide-role">Local Host · Storyteller</p>
-            <div class="guide-bio">
-              <p>Annyeonghaseyo! I was born in Seoul, but today I call Jeju Island my home, where I live with my family. After leaving the fast-paced life of the city, I fell in love with Jeju’s peaceful nature, vibrant culture, and the warmth of its people. Now, one of my greatest joys is sharing this special place with travelers from all over the world.</p>
-              <p>My goal is to make your journey in Jeju not just a trip, but a truly meaningful experience you will always remember. With warmth and care, I look forward to welcoming you to my island home. Gamsahamnida!</p>
-            </div>
-            <ul class="guide-tags" aria-label="Specialties">
-              <li>Nature &amp; culture</li><li>Family friendly</li><li>Local insider</li>
-            </ul>
-          </div>
-        </article>
-
       </div>
     </div>
   </section>
@@ -2166,26 +2165,6 @@ ul{margin:0}
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
-
-  /* ---------- Tour category filter ---------- */
-  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
-  var tourGroupsWrap = document.querySelector('.tour-groups');
-  var tourGroups = Array.prototype.slice.call(document.querySelectorAll('.tour-group'));
-
-  filterBtns.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var filter = btn.getAttribute('data-filter');
-      filterBtns.forEach(function (b) {
-        var active = b === btn;
-        b.classList.toggle('is-active', active);
-        b.setAttribute('aria-pressed', active ? 'true' : 'false');
-      });
-      tourGroups.forEach(function (group) {
-        group.hidden = !(filter === 'all' || group.getAttribute('data-group') === filter);
-      });
-      if (tourGroupsWrap) tourGroupsWrap.classList.toggle('is-filtered', filter !== 'all');
-    });
-  });
 
   /* ---------- Modals ---------- */
   var modals = Array.prototype.slice.call(document.querySelectorAll('.modal'));

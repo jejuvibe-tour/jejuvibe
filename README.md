@@ -28,8 +28,8 @@ jejuvibetour-site/
 ```
 
 - **총 12개 투어**: `Exclusive Experiences` 3개 + `Private Signature Tours` 9개.
-  투어 섹션 상단의 필터(`All Tours 12` / `Exclusive Experiences 3` / `Private Signature Tours 9`) 세 개로
-  그룹을 골라 볼 수 있고, 기본(All)에서는 두 그룹이 제목과 함께 순서대로 모두 보입니다.
+- **메인 페이지 섹션 순서** (2026-12-30 변경): Hero → Fact bar → 투어 소개(`#tours`, Exclusive Experiences 3개) → 가이드 소개(`#guides`, Meet Our Guides) → 일반 투어(`#signature`, Private Signature Tours 9개) → Why Book Direct(`#why`) → FAQ(`#faq`) → Footer.
+  투어 섹션 상단의 칩(`All Tours 12` / `Exclusive Experiences 3` / `Private Signature Tours 9`)은 각각 `#tours` / `#group-exclusive` / `#group-signature`로 이동하는 앵커 링크입니다.
 - **Private Signature Tours 9개** = 기존 5개(`Private Shore Excursion`, `Jeju Eco Tour`, `Colors of Jeju`, `Jeju’s Journey to Peace`, `The Heritage of Jeju`) + 2026-12-28에 ToursByLocals에서 그룹 안으로 옮겨 통합한 4개(`Mt. Halla Private Hiking`, `A Bite of Jeju`, `2-Day Jeju Vibe`, `3-Day Jeju Vibe`).
   모두 같은 Signature 배지·카드 버튼(`View Details` + `WhatsApp` +82 10 3485 8818)·모달 CTA(`WhatsApp inquiry` + `Email inquiry`)로 통일되어 있고, ToursByLocals 예약 링크·표기는 모두 제거되었습니다.
   가격은 **8시간 = USD 350 / group** 기준으로 전부 `/ group` 통일:
@@ -44,7 +44,7 @@ jejuvibetour-site/
 - 일부 사진은 여러 투어 갤러리에서 같은 로컬 파일을 재사용합니다
   (예: `tour-shore-8.webp` = Hamdeok Beach, `tour-eco-4.webp` = Gotjawal 나무뿌리 등).
 - 외부 의존성: Google Fonts(Playfair Display · Inter)만 사용. 인터넷이 없어도 시스템 폰트로 표시됨.
-- 모든 내부 링크는 `#tours`, `#guides`, `#why`, `#faq`, `#contact` 앵커.
+- 모든 내부 링크는 `#tours`, `#group-exclusive`, `#group-signature`, `#signature`, `#guides`, `#why`, `#faq`, `#contact` 앵커.
 - WhatsApp 링크: 사이트 공통(헤더·히어로·Contact·Footer·플로팅, 5곳) + 투어 카드·모달 24곳(12개 투어 × 2) = 총 29곳. 12개 투어 모두 카드·모달 프리필 문구가 들어가고, Private Signature 9개 전부와 Exclusive Onggi 카드·모달(2곳)은 메인 번호 `821034858818`, Farm-to-Table 카드·모달(2곳)은 `821037205141`, Haenyeo 카드·모달(2곳)은 `821062165020`.
 - 이메일: `mailto:admin@jejuvibetour.kr`
 - eBook 링크(가이드 Yolly 소개 + 책 표지 카드): `https://litt.ly/livingforleaving_/sale/cdvsMq2`
